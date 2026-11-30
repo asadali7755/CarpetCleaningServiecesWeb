@@ -60,7 +60,7 @@ export default function Footer() {
         </div>
 
         <div className="ft-bottom">
-          <span>© {new Date().getFullYear()} {BRAND}. All rights reserved.</span>
+          <span>© {new Date().getFullYear()} {BRAND}, the carpet service of <a href="https://servedubai.ae" target="_blank" rel="noopener">Madinat Alhaya Building Cleaning Services</a>. All rights reserved.</span>
           <span>carpetcleaningdubai.com</span>
         </div>
       </div>

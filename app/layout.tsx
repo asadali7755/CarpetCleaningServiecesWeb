@@ -91,7 +91,10 @@ const localBusiness = {
   "@type": "LocalBusiness",
   "@id": `${SITE_URL}/#business`,
   name: BRAND,
-  alternateName: ["Al Haya Carpet Cleaning", "Al Haya Carpet Cleaning Services", "Alhaya Carpet Cleaning"],
+  alternateName: ["Al Haya Carpet Cleaning", "Al Haya Carpet Cleaning Services", "Alhaya Carpet Cleaning", "Madinat Alhaya Building Cleaning Services"],
+  // The same business and Google Business Profile as servedubai.ae.
+  legalName: "Madinat Alhaya Building Cleaning Services",
+  parentOrganization: { "@type": "Organization", name: "Madinat Alhaya Building Cleaning Services", url: "https://servedubai.ae" },
   description:
     "Professional carpet deep shampoo cleaning at your home or office. Residential and commercial carpet cleaning, stubborn stain removal and odour treatment across all UAE Emirates.",
   url: SITE_URL,
@@ -112,8 +115,8 @@ const localBusiness = {
     closes: "22:00",
   },
   areaServed: EMIRATE_NAMES.map((n) => ({ "@type": "City", name: n })),
-  hasMap: "https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9",
-  sameAs: ["https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9", FACEBOOK_URL, LINKEDIN_URL],
+  hasMap: "https://maps.google.com/?cid=6869714684941781181",
+  sameAs: ["https://maps.google.com/?cid=6869714684941781181", "https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9", "https://servedubai.ae", FACEBOOK_URL, LINKEDIN_URL],
   knowsAbout: [
     "Carpet cleaning", "Carpet deep shampoo cleaning", "Rug cleaning", "Persian rug cleaning",
     "Sofa and upholstery cleaning", "Carpet stain removal", "Carpet odour removal", "Office carpet cleaning",

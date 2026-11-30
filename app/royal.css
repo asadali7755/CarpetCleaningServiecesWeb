@@ -549,3 +549,6 @@ button, input, select, textarea, .cc-gbp-btn,
 /* in-text links (keyword anchors to related pages) */
 .rh-sub a, .ar-body a, .mg-grid a { color: var(--royal); font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 3px; }
 .rh-sub a:hover, .ar-body a:hover, .mg-grid a:hover { color: var(--gold-2); }
+
+/* Footer note link to the parent business */
+.ft-bottom a { color: var(--royal); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 2px; }
