@@ -276,6 +276,118 @@ export const AREAS: Area[] = [
     ],
     updated: "2026-11-30",
   },
+  {
+    slug: "al-nuaimiya",
+    parent: "ajman",
+    name: "Al Nuaimiya",
+    altNames: ["Al Nuaimia", "Nuaimiya"],
+    title: "Carpet & Sofa Cleaning Al Nuaimiya Ajman | At Home",
+    metaDesc: "Carpet, sofa and rug cleaning in Al Nuaimiya, Ajman: Nuaimiya Towers and family flats near the Sharjah border, cleaned at your home. Free WhatsApp quote.",
+    h1: "Carpet & Sofa Cleaning in Al Nuaimiya, Ajman",
+    intro: "Carpet, sofa and rug cleaning in Al Nuaimiya, Ajman — the Nuaimiya Towers, family flats and low-rise buildings close to the Sharjah border. Our trained, background-checked team comes up to your flat and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Apartments", "Family flats", "Sofas & carpets", "Same-day slots"],
+    seeAlso: [
+      { before: "For sofas, armchairs and majlis seating, see", label: "Sofa and upholstery cleaning", href: "/services/sofa-upholstery-cleaning" },
+    ],
+    highlights: [
+      { t: "We come up to you", d: "Portable machines go up in the lift, so carpets and sofas are cleaned in your flat." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Al Nuaimiya flats",
+        fig: "strip",
+        paras: [
+          "Al Nuaimiya is one of Ajman's most crowded residential areas: the Nuaimiya Towers, rows of family buildings and older low-rise blocks, right next to the Sharjah border. Many flats are home to large families, so the same fitted carpet is walked on by children, guests and everyone coming in from the street.",
+          "Sand from the open plots and dust from the main roads come in on shoes and through balcony doors, and with the AC on most of the year it sinks deep into the pile. The result is grey walkways, dark spots from cooking and tea, and a stale smell that comes back even after vacuuming.",
+          "We vacuum out the loose sand first, [treat stains and spots](/services/stain-removal), then deep shampoo the fitted carpet in place and rinse it with our extraction machine, so the dirt and most of the water come out together.",
+        ],
+      },
+      {
+        h2: "Sofa cleaning in Al Nuaimiya",
+        paras: [
+          "In a busy family flat the sofa is also the dining spot, the guest bed and the children's play area. Fabric sofas collect body oil on the arms, food and karak spills on the seats and dust in the seams.",
+          "We clean fabric sofas, armchairs and dining chairs at your home: cushions and crevices are vacuumed, stains are treated first, then the fabric is cleaned with upholstery tools and the dirty water is taken back out. Carpets and sofa can be done in the same visit — see [sofa and upholstery cleaning](/services/sofa-upholstery-cleaning).",
+        ],
+      },
+      {
+        h2: "Rugs, mattresses and moving out",
+        fig: "rug",
+        paras: [
+          "Living-room rugs are checked for fibre and colour first and cleaned with a method that suits them — more on our [rug cleaning](/services/rug-cleaning) page. For cooking, smoke or damp smells in closed-up flats we add [odour treatment](/services/odor-removal).",
+          "Moving out of an Al Nuaimiya flat, or getting one ready for new tenants? Send photos of each room on WhatsApp and we quote for the whole flat in one go.",
+        ],
+      },
+    ],
+    clip: "fitted",
+    pairs: ["shampoo", "spot", "extraction"],
+    nearby: ["Al Rashidiya", "Al Jurf", "Al Rumailah", "Ajman Corniche", "Al Nahda (Sharjah)", "Al Khan (Sharjah)"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Nuaimiya, Ajman?", a: "Yes. We clean fitted carpets, rugs and sofas in the Nuaimiya Towers and the family buildings across Al Nuaimiya. Our team comes up to your flat and cleans on site." },
+      { q: "How much does carpet or sofa cleaning cost in Al Nuaimiya?", a: "It depends on the size of the carpet or sofa, the fabric and how dirty or stained it is. Send a photo on WhatsApp and we reply with a free quote for your flat." },
+      { q: "Can you clean my sofa and carpets in one visit?", a: "Yes. Carpets, rugs, sofas and dining chairs can all be cleaned in the same visit." },
+      { q: "Can I book for the same day in Al Nuaimiya?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
+    ],
+    updated: "2026-11-30",
+  },
+  {
+    slug: "al-rashidiya",
+    parent: "ajman",
+    name: "Al Rashidiya",
+    altNames: ["Rashidiya", "Al Rashidiya Ajman"],
+    title: "Carpet & Sofa Cleaning Al Rashidiya Ajman | At Home",
+    metaDesc: "Carpet, sofa and rug cleaning in Al Rashidiya, Ajman: Rashidiya Towers and flats near the Corniche, cleaned at your home. Same-day slots, free quote.",
+    h1: "Carpet & Sofa Cleaning in Al Rashidiya, Ajman",
+    intro: "Carpet, sofa and rug cleaning in Al Rashidiya, Ajman — the Rashidiya Towers and apartment buildings between the Corniche and the city centre. Our trained, background-checked team comes up to your flat and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Tower apartments", "Near the Corniche", "Sofas & carpets", "Same-day slots"],
+    seeAlso: [
+      { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+    ],
+    highlights: [
+      { t: "We come up to you", d: "Our machines are portable, so nothing has to leave your building." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Rashidiya tower flats",
+        fig: "strip",
+        paras: [
+          "Al Rashidiya is full of tall apartment buildings, including the Rashidiya Towers, close to the Ajman Corniche. Being near the sea, these flats deal with humid air on top of the usual sand and dust, and with windows kept closed and the AC running, moisture and smells stay trapped in the carpet.",
+          "Compact layouts mean beds, sofas and rugs sit in the same place all year, so the carpet around them packs down and the walkways go grey. We vacuum the sand out first, [treat stains](/services/stain-removal), then deep shampoo and extract the carpet in place so it is clean down to the base, not just on the surface.",
+        ],
+      },
+      {
+        h2: "Sofas, rugs and damp smells",
+        fig: "rug",
+        paras: [
+          "Fabric sofas and dining chairs are cleaned on site with upholstery tools, in the same visit as the carpets ([sofa and upholstery cleaning](/services/sofa-upholstery-cleaning)). Wool, viscose or Persian-style rugs get a fibre and colour check first and a gentle method that suits them.",
+          "Musty, damp smells are common in sea-side flats. Where a carpet smells even after cleaning, we add [odour treatment](/services/odor-removal) to deal with the source rather than cover it with perfume.",
+        ],
+      },
+      {
+        h2: "Getting into your building",
+        paras: [
+          "Tell us the building name when you book, and anything the building management asks of contractors, such as which lift to use or where to park. Our machines are portable and go up in the lift; all you need to do is clear small items off the carpet before the team arrives.",
+        ],
+      },
+    ],
+    clip: "fitted",
+    pairs: ["extraction", "spot", "deep"],
+    nearby: ["Ajman Corniche", "Al Nuaimiya", "Al Rumailah", "Al Bustan", "Al Nakhil", "Al Jurf"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Rashidiya, Ajman?", a: "Yes. We clean carpets, rugs and sofas in the Rashidiya Towers and the other apartment buildings across Al Rashidiya. Our team comes up to your flat and cleans on site." },
+      { q: "How much does carpet cleaning cost in Al Rashidiya?", a: "It depends on the size of the carpet, its fibre and how dirty or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
+      { q: "My carpet smells damp — can you fix it?", a: "Usually, yes. We deep clean and extract the carpet and add odour treatment where the smell comes from moisture, food or pets. Send a photo and tell us about the smell on WhatsApp." },
+      { q: "Can I book for the same day in Al Rashidiya?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
+    ],
+    updated: "2026-11-30",
+  },
 ];
 
 export function getArea(parent: string, slug: string): Area | undefined {

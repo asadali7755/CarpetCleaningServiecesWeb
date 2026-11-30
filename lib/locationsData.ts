@@ -95,6 +95,8 @@ export const LOCATIONS: Location[] = [
     seeAlso: [
       { before: "For sofas, armchairs and majlis seating, see", label: "sofa and upholstery cleaning", href: "/services/sofa-upholstery-cleaning" },
       { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+      { before: "In Al Nuaimiya? See", label: "carpet cleaning in Al Nuaimiya", href: "/locations/ajman/al-nuaimiya" },
+      { before: "Near the Corniche? See", label: "carpet cleaning in Al Rashidiya", href: "/locations/ajman/al-rashidiya" },
     ],
     intro: "Carpet cleaning service at home in Ajman, plus sofa, rug and majlis cleaning. Our trained, background-checked team comes to apartments in Al Nuaimiya, Al Rashidiya and the Corniche towers, and to villas in Al Rawda, Al Yasmeen, Al Helio and Al Mowaihat, with eco-friendly products that are safe for children and pets. Same-day slots are often available.",
     body: [
