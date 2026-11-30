@@ -388,6 +388,116 @@ export const AREAS: Area[] = [
     ],
     updated: "2026-11-30",
   },
+  {
+    slug: "al-taawun",
+    parent: "sharjah",
+    name: "Al Taawun",
+    altNames: ["Al Taawun & Al Khan", "Al Tawun"],
+    title: "Carpet & Sofa Cleaning Al Taawun & Al Khan Sharjah",
+    metaDesc: "Carpet, sofa and rug cleaning in Al Taawun and Al Khan, Sharjah: tower flats by the Expo Centre and the lagoon, cleaned at your home. Free WhatsApp quote.",
+    h1: "Carpet & Sofa Cleaning in Al Taawun & Al Khan, Sharjah",
+    intro: "Carpet, sofa and rug cleaning in Al Taawun and Al Khan, Sharjah — the tower apartments along Al Taawun Street, around Expo Centre Sharjah and the Al Khan lagoon. Our trained, background-checked team comes up to your flat and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Tower apartments", "Al Khan lagoon", "Sofas & carpets", "Same-day slots"],
+    seeAlso: [
+      { before: "For sofas, armchairs and majlis seating, see", label: "Sofa and upholstery cleaning", href: "/services/sofa-upholstery-cleaning" },
+    ],
+    highlights: [
+      { t: "We come up to you", d: "Portable machines go up in the lift, so carpets and sofas are cleaned in your flat." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Al Taawun towers",
+        fig: "strip",
+        paras: [
+          "Al Taawun is a line of high-rise residential towers along Al Taawun Street, from Expo Centre Sharjah towards the Dubai border. Many flats have fitted carpet in the bedrooms and a big rug in the living room, and many families moved here for the space and the lagoon views.",
+          "Being next to the water, these flats get humid air as well as sand from the roads and building sites. With windows closed and the AC on, damp and cooking smells settle into the carpet and the walkways go grey. We vacuum out the sand, [treat stains and spots](/services/stain-removal), then deep shampoo and extract the carpet in place so the dirt comes out with the water.",
+        ],
+      },
+      {
+        h2: "Al Khan flats and the lagoon side",
+        paras: [
+          "Al Khan, between the old fishing village and the lagoon, mixes newer towers with older buildings. Sea air here is even closer, so musty smells are a common complaint. Where a carpet still smells after cleaning, we add [odour treatment](/services/odor-removal) to deal with the source instead of covering it with perfume.",
+          "Tell us the building name when you book, and anything the building management asks of contractors, such as which lift to use or where to park. Our machines are portable, so nothing has to be carried out of the building.",
+        ],
+      },
+      {
+        h2: "Sofas and rugs in Al Taawun and Al Khan",
+        fig: "rug",
+        paras: [
+          "Fabric sofas, armchairs and dining chairs are cleaned at your home with upholstery tools, in the same visit as the carpets — see [sofa and upholstery cleaning](/services/sofa-upholstery-cleaning). Living-room rugs get a fibre and colour check first and a gentle method that suits them, including handmade and Persian rugs ([Persian carpet cleaning](/services/persian-rug-cleaning-dubai)).",
+        ],
+      },
+    ],
+    clip: "fitted",
+    pairs: ["extraction", "shampoo", "spot"],
+    nearby: ["Al Nahda", "Al Majaz", "Al Qasimia", "Al Mamzar (Dubai)", "Al Nahda (Dubai)", "Muwaileh"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Taawun, Sharjah?", a: "Yes. We clean carpets, rugs and sofas in the towers along Al Taawun Street and around Expo Centre Sharjah. Our team comes up to your flat and cleans on site." },
+      { q: "Do you also cover Al Khan?", a: "Yes. We clean carpets, sofas and rugs in Al Khan flats and towers too, as well as nearby Al Majaz, Al Qasimia and Al Nahda." },
+      { q: "How much does carpet or sofa cleaning cost in Al Taawun?", a: "It depends on the size of the carpet or sofa, the fabric and how dirty or stained it is. Send a photo on WhatsApp and we reply with a free quote." },
+      { q: "My carpet smells damp — can you fix it?", a: "Usually, yes. We deep clean and extract the carpet and add odour treatment where the smell comes from moisture, food or pets. Send a photo and tell us about the smell on WhatsApp." },
+      { q: "Can I book for the same day in Al Taawun or Al Khan?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
+    ],
+    updated: "2026-11-30",
+  },
+  {
+    slug: "al-majaz",
+    parent: "sharjah",
+    name: "Al Majaz",
+    altNames: ["Al Majaz 1", "Al Majaz 2", "Al Majaz 3"],
+    title: "Carpet & Sofa Cleaning Al Majaz Sharjah | At Your Home",
+    metaDesc: "Carpet, sofa, rug and majlis cleaning in Al Majaz, Sharjah: flats by Khalid Lagoon and the Majaz Waterfront, cleaned at your home. Free WhatsApp quote.",
+    h1: "Carpet & Sofa Cleaning in Al Majaz, Sharjah",
+    intro: "Carpet, sofa, rug and majlis cleaning in Al Majaz, Sharjah — the apartment buildings around Khalid Lagoon and the Al Majaz Waterfront, and the family homes towards Al Qasimia. Our trained, background-checked team comes to you and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Apartments", "Family homes", "Majlis & rugs", "Same-day slots"],
+    seeAlso: [
+      { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+    ],
+    highlights: [
+      { t: "We come to you", d: "Flats and family homes across Al Majaz 1, 2 and 3 — the carpet is cleaned where it lies." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Al Majaz apartments",
+        fig: "strip",
+        paras: [
+          "Al Majaz wraps around Khalid Lagoon and the Majaz Waterfront, with apartment buildings of every age across Al Majaz 1, 2 and 3. Older buildings often have fitted carpet that has been there for years; newer ones have light carpet that shows every mark.",
+          "Years of sand, dust and spills pack down into an old carpet until it looks flat and grey. A deep shampoo and extraction lifts the pile and brings the colour back — we vacuum the sand out first, [treat stains and spots](/services/stain-removal), then clean and rinse the carpet in place.",
+        ],
+      },
+      {
+        h2: "Majlis, rugs and family homes",
+        fig: "rug",
+        paras: [
+          "Al Majaz and neighbouring Al Qasimia have many family homes with a majlis room, floor cushions and handmade rugs. Majlis cushions and seating are cleaned on site with low-moisture methods that protect decorative fabric and embroidery.",
+          "Handmade and Persian rugs get a dye test on a hidden corner and a gentle, low-moisture wash with the fringe combed straight ([Persian carpet cleaning](/services/persian-rug-cleaning-dubai)). Machine-made, wool and viscose rugs are cleaned with the method that suits each one ([rug cleaning](/services/rug-cleaning)).",
+        ],
+      },
+      {
+        h2: "Sofa cleaning in Al Majaz",
+        paras: [
+          "Fabric sofas, armchairs and dining chairs are cleaned at your home: cushions and seams are vacuumed, stains are treated first, then the fabric is cleaned with upholstery tools and the dirty water is taken back out. Carpets and sofas can be done in the same visit — see [sofa and upholstery cleaning](/services/sofa-upholstery-cleaning).",
+        ],
+      },
+    ],
+    clip: "rug",
+    pairs: ["deep", "shampoo", "spot"],
+    nearby: ["Al Qasimia", "Al Taawun", "Al Khan", "Al Nahda", "Abu Shagara", "Al Butina"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Majaz, Sharjah?", a: "Yes. We clean carpets, rugs, sofas and majlis seating in flats and family homes across Al Majaz 1, 2 and 3. Our team comes to you and cleans on site." },
+      { q: "Do you clean majlis cushions in Al Majaz?", a: "Yes. Majlis cushions and floor seating are cleaned on site with low-moisture methods that protect decorative fabric." },
+      { q: "Can you clean a Persian rug at my home in Al Majaz?", a: "Yes. We test the dyes on a hidden corner first, then clean the rug with a gentle low-moisture method and comb the fringe straight." },
+      { q: "How much does carpet cleaning cost in Al Majaz?", a: "It depends on the size of the carpet, its fibre and how dirty or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
+      { q: "Can I book for the same day in Al Majaz?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
+    ],
+    updated: "2026-11-30",
+  },
 ];
 
 export function getArea(parent: string, slug: string): Area | undefined {
