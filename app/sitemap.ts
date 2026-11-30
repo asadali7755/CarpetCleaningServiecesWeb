@@ -19,7 +19,7 @@ const UPDATED = {
   about: "2026-11-26",
   contact: "2026-11-26",
   services: "2026-11-30", // lib/servicesData.ts
-  locations: "2026-11-26", // lib/locationsData.ts
+  locations: "2026-11-30", // lib/locationsData.ts
   guides: "2026-11-24", // lib/guidesData.ts
 };
 
