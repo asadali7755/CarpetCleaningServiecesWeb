@@ -22,7 +22,12 @@ export interface ServiceDetail {
   faqs: Faq[];
   /** Contextual link to the sister sofa specialist site (sofa service only). */
   specialist?: { lead: string; label: string; href: string; links: { label: string; href: string }[] };
+  /** A narrower page under another service: left out of the 6-card grids (home, emirate pages). */
+  sub?: boolean;
 }
+
+/** The main services, for the card grids. */
+export const mainServices = () => SERVICES.filter((s) => !s.sub);
 
 export const SERVICES: ServiceDetail[] = [
   {
@@ -122,9 +127,9 @@ export const SERVICES: ServiceDetail[] = [
     ],
   },
   {
-    num: "04", slug: "rug-cleaning", name: "Rug Cleaning", h2: "Rug Cleaning Dubai — Persian, Wool & Silk Rugs",
-    metaDesc: "Rug cleaning in Dubai for Persian, wool, silk and shaggy rugs, with a method chosen for each fibre. Send a photo on WhatsApp for a free quote.",
-    icon: "rug", kw: "Persian rug cleaning Dubai · wool carpet cleaning · shaggy rug cleaning UAE · oriental rug care",
+    num: "04", slug: "rug-cleaning", name: "Rug Cleaning", h2: "Rug Cleaning Dubai — Wool, Shaggy, Silk & Synthetic Rugs",
+    metaDesc: "Rug cleaning in Dubai, Sharjah and Ajman for wool, shaggy, silk and synthetic rugs, with a method chosen for each fibre. Free quote on WhatsApp.",
+    icon: "rug", kw: "rug cleaning Dubai · wool rug cleaning · shaggy rug cleaning UAE · rug cleaning Sharjah",
     img: "/images/services/specialized-rug-care-service-dubai.webp",
     cardImg: "/images/services/specialized-rug-care-service-dubai.webp",
     images: ["/images/gallery/professional-carpet-cleaning-team-dubai.webp", "/images/gallery/carpet-steam-extraction-cleaning-uae.webp"],
@@ -143,20 +148,56 @@ export const SERVICES: ServiceDetail[] = [
       { t: "Shaggy & Deep Pile", d: "Deep agitation pulls sand and pet hair from the base of the rug." },
       { t: "Synthetic (Nylon/Poly)", d: "High-pressure deep shampoo extraction for maximum stain removal." },
     ],
+    specialist: {
+      lead: "Have a Persian, Kashan, Tabriz or other hand-knotted rug? Handmade rugs with natural dyes get their own careful process.",
+      label: "Persian rug cleaning",
+      href: "/services/persian-rug-cleaning-dubai",
+      links: [],
+    },
     faqs: [
       { q: "How much does rug cleaning cost in Dubai?", a: "It depends on the rug's size, its material (wool, silk, Persian or synthetic) and how soiled or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote for that rug." },
-      { q: "Can you clean antique Persian rugs safely?", a: "Yes. We use a low-moisture, pH-neutral hand wash technique specifically designed for handmade rugs with vegetable dyes. We inspect the fringe, selvedge, and backing for existing damage before cleaning, and we test dye fastness on a hidden area before applying any solution. Our process is gentle enough for antique pieces." },
       { q: "How do you clean a shaggy rug without damaging the pile?", a: "We use specialized tools designed for deep pile that reach the base of the rug without tangling the long fibres. The process involves careful agitation from the base up, loosening trapped sand and dirt, followed by extraction. The result is usually dramatic because shaggy rugs hide a surprising amount of debris." },
       { q: "Do you clean rugs at my home?", a: "Yes. Our team cleans rugs at your home or office, so you do not need to take them anywhere. We check the fibre and colours first and choose the method to suit the rug." },
       { q: "How long does rug cleaning take?", a: "It depends on the size, fibre and condition of the rug. Send photos on WhatsApp and we tell you how long the visit will take along with your free quote. Thick wool rugs take longer to dry than thin synthetic ones." },
       { q: "Can you repair rug fringe or edges during cleaning?", a: "Minor fringe combing and straightening is included with every rug cleaning. For significant fringe damage, reweaving, or edge repair, we can recommend specialized rug repair services. We document any existing damage before cleaning so you have a clear record." },
-      { q: "Can I steam clean a Persian rug at home?", a: "No. Steam uses too much water and heat for handmade rugs with natural dyes: wool can felt (mat together for good) and the dyes can bleed. Persian and Oriental rugs need a low-moisture, pH-neutral hand clean after a dye test on a hidden corner." },
-      { q: "How often should a Persian rug be professionally cleaned?", a: "Every 12 to 24 months for a rug in daily use; a decorative rug that is rarely walked on can go longer. When the colours look dull or the pile feels packed down, dirt has built up in the fibres and it is time for a clean." },
-      { q: "What should I do if I spill something on a handmade rug?", a: "Blot it at once with a clean white cloth. Do not pour water on it, do not use any cleaning product and do not scrub. Then send us a photo on WhatsApp so we can tell you the safest next step." },
     ],
   },
   {
-    num: "05", slug: "commercial-carpet-cleaning", name: "Commercial Cleaning", h2: "Commercial & Office Carpet Cleaning UAE",
+    num: "05", slug: "persian-rug-cleaning-dubai", sub: true, name: "Persian Rug Cleaning", h2: "Persian Carpet Cleaning Dubai — Handmade & Silk Rugs",
+    metaDesc: "Persian and handmade carpet cleaning at your home in Dubai, Sharjah and Ajman: dye test, gentle low-moisture wash, fringe care. Free WhatsApp quote.",
+    icon: "rug", kw: "persian carpet cleaning dubai · persian rug cleaning · handmade carpet cleaning dubai · silk carpet cleaning dubai",
+    img: "/media/rug-shampoo-lather-dubai.jpg",
+    cardImg: "/media/rug-shampoo-lather-dubai.jpg",
+    images: ["/media/rug-shampoo-lather-dubai.jpg"],
+    intro: "Persian, Kashan, Tabriz, Isfahan, Kashmir and other hand-knotted carpets, cleaned at your home in Dubai, Sharjah and Ajman. We test the dyes first, use a gentle low-moisture wash and look after the fringe, so the colours and the weave stay as they should.",
+    body: [
+      "A Persian carpet is not cleaned like a fitted carpet. It is knotted by hand from wool or silk on a cotton foundation, and many are coloured with natural dyes. Too much water makes those dyes run, turns light areas brown as the cotton wicks dirty water up, and can shrink the rug unevenly. Strong, alkaline cleaners strip the natural lanolin from wool and leave it dry and brittle. That is why we use a slower, low-moisture method with wool-safe products.",
+      "How to tell if your rug is handmade: turn a corner over. On a hand-knotted rug the pattern on the back mirrors the front and you can see each knot. The fringe is the end of the warp threads running through the rug, not a strip sewn on afterwards. Small irregularities in the pattern are normal. Machine-made rugs usually have a glued or mesh backing and a sewn-on fringe — they can take a stronger clean.",
+      "Every Persian rug job starts with a check. We look at the fibre, the fringe and the edges, note any existing wear or old damage, and test the dyes on a hidden corner with a damp white cloth. If a colour runs, we change the method before the rug gets wet.",
+      "Then we vacuum both sides of the rug, because sand and grit trapped at the base act like sandpaper on the fibres every time someone walks on it. The rug is cleaned with a wool-safe solution and gentle hand work on delicate areas, rinsed and extracted so the dirt comes out instead of soaking into the foundation. The fringe is washed and combed straight, and the rug is left to dry flat with good airflow before furniture goes back on it.",
+      "Silk and silk-look rugs need even more care. Real silk is cleaned with very little water and no rubbing. Viscose (often sold as art silk or bamboo silk) loses its shine and can turn brown or yellow if it gets too wet, so we check which one you have before we start.",
+      "Common problems we see on Persian rugs in UAE homes: fine sand packed into the base, faded patches near windows, dry fibres from constant AC, karak and coffee spills, and pet accidents that soak through to the foundation. Rotating the rug every six months, vacuuming without a beater bar, using a rug pad and blotting spills straight away all help it last for generations.",
+      "We clean Persian and handmade rugs at homes and villas across Dubai — Jumeirah, Al Barsha, Arabian Ranches, Mirdif, Marina apartments — and in Sharjah (Al Majaz, Al Khan, Muwaileh, Al Nahda) and Ajman. Send a photo of the rug, a photo of the back corner and the rough size on WhatsApp for a free quote.",
+    ],
+    feat: [
+      { t: "Dye Test First", d: "Colours are tested on a hidden corner before the rug gets wet." },
+      { t: "Low-Moisture Wash", d: "Wool-safe products and gentle hand work protect natural dyes." },
+      { t: "Fringe Care", d: "The fringe is washed and combed straight, not left grey." },
+      { t: "At Your Home", d: "Our trained, background-checked team cleans the rug on site." },
+    ],
+    faqs: [
+      { q: "How much does Persian carpet cleaning cost in Dubai?", a: "It depends on the rug's size, whether it is wool or silk, and how dirty or stained it is. Send a photo of the rug, a photo of the back corner and the rough size on WhatsApp, and we reply with a free quote." },
+      { q: "Can you clean antique Persian rugs safely?", a: "Yes. We use a low-moisture, pH-neutral hand wash technique specifically designed for handmade rugs with vegetable dyes. We inspect the fringe, selvedge, and backing for existing damage before cleaning, and we test dye fastness on a hidden area before applying any solution. Our process is gentle enough for antique pieces." },
+      { q: "Do you clean silk Persian rugs?", a: "Yes, with very little water and no rubbing, after a dye test. If the rug is viscose (art silk) rather than real silk we use an even gentler method, because viscose can turn brown when it gets too wet." },
+      { q: "How do I know if my rug is handmade or machine-made?", a: "Turn a corner over. A hand-knotted rug shows the same pattern on the back as on the front, with each knot visible, and the fringe is part of the rug's warp threads. A machine-made rug usually has a glued or mesh backing and a fringe sewn on afterwards." },
+      { q: "Can I steam clean a Persian rug at home?", a: "No. Steam uses too much water and heat for handmade rugs with natural dyes: wool can felt (mat together for good) and the dyes can bleed. Persian and Oriental rugs need a low-moisture, pH-neutral hand clean after a dye test on a hidden corner." },
+      { q: "How often should a Persian rug be professionally cleaned?", a: "Every 12 to 24 months for a rug in daily use; a decorative rug that is rarely walked on can go longer. When the colours look dull or the pile feels packed down, dirt has built up in the fibres and it is time for a clean." },
+      { q: "What should I do if I spill something on a handmade rug?", a: "Blot it at once with a clean white cloth. Do not pour water on it, do not use any cleaning product and do not scrub. Then send us a photo on WhatsApp so we can tell you the safest next step." },
+      { q: "Do you clean Persian rugs in Sharjah and Ajman?", a: "Yes. We clean Persian and handmade rugs at homes in Sharjah — Al Majaz, Al Khan, Muwaileh, Al Nahda and other areas — and across Ajman, as well as in Dubai and Abu Dhabi." },
+    ],
+  },
+  {
+    num: "06", slug: "commercial-carpet-cleaning", name: "Commercial Cleaning", h2: "Commercial & Office Carpet Cleaning UAE",
     metaDesc: "Office and commercial carpet cleaning across the UAE: offices, shops, clinics and hotels, cleaned at times that suit your business. Free quote.",
     icon: "office", kw: "office carpet cleaning service UAE · commercial carpet cleaning · residential and commercial carpet cleaning",
     img: "/images/gallery/commercial-carpet-cleaning-technician-uae.webp",
@@ -187,7 +228,7 @@ export const SERVICES: ServiceDetail[] = [
     ],
   },
   {
-    num: "06", slug: "sofa-upholstery-cleaning", name: "Sofa & Upholstery", h2: "Sofa & Upholstery Cleaning Dubai",
+    num: "07", slug: "sofa-upholstery-cleaning", name: "Sofa & Upholstery", h2: "Sofa & Upholstery Cleaning Dubai",
     metaDesc: "Sofa and upholstery cleaning in Dubai and the UAE: fabric sofas, armchairs, majlis seating and dining chairs cleaned at your home. Free quote.",
     icon: "sofa", kw: "sofa cleaning Dubai · upholstery cleaning UAE · furniture deep cleaning",
     img: "/images/services/sofa-upholstery-cleaning-service-dubai.webp",

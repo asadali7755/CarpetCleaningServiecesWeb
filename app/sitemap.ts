@@ -18,7 +18,7 @@ const UPDATED = {
   blogHub: "2026-08-05",
   about: "2026-11-26",
   contact: "2026-11-26",
-  services: "2026-11-26", // lib/servicesData.ts
+  services: "2026-11-30", // lib/servicesData.ts
   locations: "2026-11-26", // lib/locationsData.ts
   guides: "2026-11-24", // lib/guidesData.ts
 };

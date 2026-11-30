@@ -15,7 +15,7 @@ import RequestCall from "@/components/RequestCall";
 import { Icon } from "@/components/Icons";
 import { LOCATIONS, getLocation, locationAnchor } from "@/lib/locationsData";
 import { areasFor, areaPath } from "@/lib/areasData";
-import { SERVICES } from "@/lib/servicesData";
+import { mainServices } from "@/lib/servicesData";
 import { SITE_URL, BRAND, PHONE_DISPLAY, PHONE_TEL, EMAIL, waHref } from "@/components/constants";
 
 export function generateStaticParams() {
@@ -166,7 +166,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
               <h2 className="rh-h2">Our services in {l.name}</h2>
             </div>
             <div className="rh-svc-grid">
-              {SERVICES.map((s, i) => (
+              {mainServices().map((s, i) => (
                 <Link className="rh-svc tilt" data-reveal="zoom" key={s.slug} href={`/services/${s.slug}`}>
                   <div className="rh-svc-img">
                     <Image src={s.cardImg} alt={`${s.name} in ${l.name} — Al Haya Carpet Cleaning`} fill sizes="(max-width:600px) 100vw,(max-width:1000px) 50vw,33vw" />

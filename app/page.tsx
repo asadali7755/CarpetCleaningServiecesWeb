@@ -11,7 +11,7 @@ import PhotoStrip from "@/components/PhotoStrip";
 import CarpetBackdrop from "@/components/CarpetBackdrop";
 import { Icon } from "@/components/Icons";
 import { PHONE_DISPLAY, PHONE_TEL, waHref, SITE_URL, BRAND, EMAIL } from "@/components/constants";
-import { SERVICES } from "@/lib/servicesData";
+import { SERVICES, mainServices } from "@/lib/servicesData";
 import { LOCATIONS, locationAnchor } from "@/lib/locationsData";
 
 const PRICES: Record<string, string> = {
@@ -191,12 +191,13 @@ export default function Home() {
             <p className="rh-sub">
               From fitted carpets to Persian rugs, our carpet cleaners come to your home or office. Looking for something specific? See{" "}
               <Link href="/services/carpet-cleaning">carpet washing and deep shampoo</Link>,{" "}
-              <Link href="/services/rug-cleaning">rug cleaning in Dubai</Link> or{" "}
+              <Link href="/services/rug-cleaning">rug cleaning in Dubai</Link>,{" "}
+              <Link href="/services/persian-rug-cleaning-dubai">Persian carpet cleaning</Link> or{" "}
               <Link href="/services/sofa-upholstery-cleaning">sofa and carpet cleaning</Link>.
             </p>
           </div>
           <div className="rh-svc-grid">
-            {SERVICES.map((s, i) => (
+            {mainServices().map((s, i) => (
               <Link className="rh-svc" data-reveal key={s.slug} href={`/services/${s.slug}`}>
                 <div className="rh-svc-img">
                   <Image src={s.cardImg} alt={`${s.name} service — Al Haya Carpet Cleaning Dubai`} fill sizes="(max-width:600px) 100vw,(max-width:1000px) 50vw,33vw" />
