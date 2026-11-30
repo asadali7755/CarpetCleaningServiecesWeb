@@ -34,6 +34,7 @@ export const LOCATIONS: Location[] = [
     anchor: "Dubai Areas We Cover",
     seeAlso: [
       { before: "For an overview of the service, see", label: "carpet cleaning in Dubai", href: "/" },
+      { before: "Want your carpets washed at home? See", label: "carpet washing in Dubai", href: "/services/carpet-cleaning" },
       { before: "For Persian, wool and silk rugs, see", label: "rug cleaning in Dubai", href: "/services/rug-cleaning" },
       { before: "In a Marina or JBR tower? See", label: "carpet cleaning in Dubai Marina", href: "/locations/dubai/dubai-marina" },
     ],

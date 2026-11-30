@@ -31,14 +31,15 @@ export const mainServices = () => SERVICES.filter((s) => !s.sub);
 
 export const SERVICES: ServiceDetail[] = [
   {
-    num: "01", slug: "carpet-cleaning", name: "Carpet Deep Shampoo", h2: "Carpet Deep Shampoo Cleaning Dubai & UAE",
-    metaDesc: "Carpet deep shampoo cleaning at your home or office in Dubai and across the UAE. Lifts sand, dust and grime from the pile. Free quote on WhatsApp.",
-    icon: "carpet", kw: "carpet deep shampoo cleaning · carpet shampooing services Dubai · professional carpet cleaning UAE",
+    num: "01", slug: "carpet-cleaning", name: "Carpet Washing & Shampoo", h2: "Carpet Washing & Deep Shampoo Cleaning Dubai",
+    metaDesc: "Carpet washing and deep shampoo cleaning in Dubai, Sharjah and Ajman, done at your home: sand, dust and stains rinsed out of the pile. Free WhatsApp quote.",
+    icon: "carpet", kw: "carpet washing dubai · carpet shampoo dubai · deep carpet cleaning dubai · carpet shampooing services",
     img: "/images/gallery/professional-carpet-cleaning-technician-dubai.webp",
     cardImg: "/images/services/carpet-deep-shampoo-cleaning-card-dubai.webp",
     images: ["/images/services/carpet-deep-cleaning-process-uae.webp", "/images/gallery/carpet-shampoo-deep-cleaning-dubai.webp"],
-    intro: "Our signature carpet deep shampoo cleaning process penetrates deep into the pile to break down compacted grime, dust mites, and allergens — essential for maintaining indoor air quality in the UAE.",
+    intro: "Carpet washing in Dubai without taking the carpet anywhere: our team deep shampoos fitted carpets and rugs at your home or office, then rinses and extracts the dirty water, so sand, dust and stains come out of the pile instead of sitting in it.",
     body: [
+      "What people call carpet washing, carpet shampoo or deep carpet cleaning is the same job done properly: loosen the dirt deep in the pile, then rinse it out. A home vacuum only lifts what sits on top. We vacuum out the loose sand, pre-treat stains and busy walkways, work a cleaning shampoo into the carpet with a rotary machine, then rinse and extract with hot-water extraction so the dirt and most of the water come out together. The carpet stays in place — fitted carpets in bedrooms, offices and corridors are washed where they lie.",
       "Our carpet deep shampoo cleaning process penetrates deep into the pile to break down compacted grime, dust mites, and allergens. This service is essential for maintaining indoor air quality in the UAE, where fine sand particles constantly settle into indoor fabrics. We lift the pile, revive fading colors, and leave your carpets feeling soft and thoroughly sanitized.",
       "Most of the water is taken out during the rinse, so the carpet is left damp, not soaked. Drying time depends on the carpet and on the AC and airflow in the room. We use eco-friendly cleaning products that are safe for children and pets.",
       "The UAE desert climate presents unique challenges for carpet care. Fine sand, carried indoors by wind and foot traffic, works its way into the base of carpet fibres where regular vacuuming cannot reach. Over time, this abrasive grit wears down individual fibres, dulling colours and weakening the weave. Our deep shampoo process uses controlled agitation at the correct temperature for your carpet type to loosen and suspend these particles before the extraction machine rinses them out.",
@@ -54,6 +55,9 @@ export const SERVICES: ServiceDetail[] = [
       { t: "All Fibre Types", d: "Wool, synthetic, shaggy, deep pile — every carpet type handled safely." },
     ],
     faqs: [
+      { q: "What is carpet washing?", a: "Carpet washing means deep shampooing the carpet and then rinsing the dirt out with an extraction machine, rather than only vacuuming the surface. We do it at your home or office in Dubai, Sharjah and Ajman, so fitted carpets do not need to be lifted." },
+      { q: "Do you offer deep carpet cleaning in Dubai?", a: "Yes. Deep carpet cleaning is our main service: vacuum, stain pre-treatment, shampoo with a rotary machine, then hot-water extraction. Send a photo and the rough size on WhatsApp for a free quote." },
+      { q: "Is carpet shampoo better than steam cleaning?", a: "They work best together. Shampoo loosens grime and stains deep in the pile; hot-water extraction (often called steam cleaning) then rinses it out. A heavily soiled carpet usually needs both." },
       { q: "How long does carpet deep shampoo cleaning take?", a: "It depends on the size of the carpet and how dirty it is. Send photos on WhatsApp and we tell you how long the visit will take along with your free quote. Drying time depends on the carpet and on the AC and airflow in the room." },
       { q: "Is carpet deep shampoo cleaning safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets. Let the carpet dry fully before children and pets use the room again." },
       { q: "How often should I get my carpet professionally cleaned in Dubai?", a: "For homes in the UAE, we recommend professional deep shampoo cleaning every 3 to 6 months. High-traffic areas, homes with pets, or carpets exposed to heavy sand ingress may benefit from quarterly cleaning. Office carpets in busy environments should be cleaned every 2 to 3 months." },
