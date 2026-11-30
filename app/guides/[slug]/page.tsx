@@ -15,7 +15,6 @@ import CtaBand from "@/components/CtaBand";
 import { SITE_URL, BRAND, PHONE_DISPLAY, PHONE_TEL, waHref } from "@/components/constants";
 
 const GUIDE_IMAGES = [
-  "/images/services/sofa-upholstery-cleaning-card-dubai.webp",
   "/images/services/carpet-deep-cleaning-process-uae.webp",
   "/images/services/carpet-deep-shampoo-cleaning-card-dubai.webp",
   "/images/gallery/commercial-carpet-cleaning-technician-uae.webp",

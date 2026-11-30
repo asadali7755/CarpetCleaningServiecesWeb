@@ -32,7 +32,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title,
     description,
-    keywords: `carpet cleaning ${l.name}, rug cleaning ${l.name}, sofa cleaning ${l.name}, mattress cleaning ${l.name}`,
+    keywords: `carpet cleaning ${l.name}, rug cleaning ${l.name}, carpet shampoo ${l.name}, persian carpet cleaning ${l.name}`,
     alternates: { canonical: url },
     openGraph: { title, description, url, images: [{ url: l.image, width: 1200, height: 630, alt: `Carpet cleaning ${l.name}` }] },
   };

@@ -72,7 +72,7 @@ export default function ContactForm() {
       </div>
       <div>
         <label htmlFor="cf-msg">Message</label>
-        <textarea id="cf-msg" value={msg} onChange={(e) => setMsg(e.target.value)} placeholder="Tell us about your carpets, rugs or sofas..." />
+        <textarea id="cf-msg" value={msg} onChange={(e) => setMsg(e.target.value)} placeholder="Tell us about your carpets or rugs..." />
       </div>
       {status === "error" && <SendFailNote />}
       <button type="submit" className="btn-green" style={{ alignSelf: "flex-start" }} disabled={status === "sending"}>

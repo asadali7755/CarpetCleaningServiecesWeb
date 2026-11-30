@@ -16,7 +16,6 @@ import { SITE_URL, PHONE_DISPLAY, PHONE_TEL, waHref } from "@/components/constan
 const BLOG_THUMBS = [
   "/images/services/carpet-deep-shampoo-cleaning-card-dubai.webp",
   "/images/services/carpet-deep-cleaning-process-uae.webp",
-  "/images/services/sofa-upholstery-cleaning-card-dubai.webp",
   "/images/services/professional-stain-removal-service-dubai.webp",
   "/images/gallery/professional-carpet-cleaning-technician-dubai.webp",
   "/images/services/specialized-rug-cleaning-service-dubai.webp",

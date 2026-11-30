@@ -135,10 +135,9 @@ export default function QuoteCallSection() {
                     <option value="">Select Service</option>
                     <option value="Carpet Cleaning">Carpet Cleaning</option>
                     <option value="Rug Cleaning">Rug Cleaning</option>
-                    <option value="Sofa Cleaning">Sofa Cleaning</option>
-                    <option value="Mattress Cleaning">Mattress Cleaning</option>
-                    <option value="Curtain Cleaning">Curtain Cleaning</option>
-                    <option value="Deep Cleaning">Deep Cleaning</option>
+                    <option value="Persian Carpet Cleaning">Persian Carpet Cleaning</option>
+                    <option value="Carpet Stain / Odour Removal">Carpet Stain / Odour Removal</option>
+                    <option value="Office Carpet Cleaning">Office Carpet Cleaning</option>
                   </select>
                 </div>
                 <button type="submit" className="btn-green" disabled={loading} style={{ border: 'none', cursor: 'pointer', width: '100%', justifyContent: 'center' }}>

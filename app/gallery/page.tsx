@@ -18,7 +18,7 @@ import { SITE_URL, BRAND, waHref } from "@/components/constants";
 export const metadata: Metadata = {
   title: "Gallery — Real Carpet Cleaning Results Dubai & UAE",
   description:
-    "Photos and videos of our carpet, rug and sofa cleaning jobs in Dubai and across the UAE: deep shampoo, stain removal and rug care, before and after.",
+    "Photos and videos of our carpet and rug cleaning jobs in Dubai and across the UAE: deep shampoo, stain removal and rug care, before and after.",
   alternates: { canonical: `${SITE_URL}/gallery` },
   openGraph: {
     title: "Gallery — Real Carpet Cleaning Results | Alhaya Cleaning Services",

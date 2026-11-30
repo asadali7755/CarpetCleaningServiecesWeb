@@ -10,7 +10,7 @@ import { POSTS } from "@/lib/blogData";
 // whenever you change that page's text, so Google sees which pages are new.
 // Do not use the build time: then every page looks changed on every deploy.
 const UPDATED = {
-  home: "2026-11-26",
+  home: "2026-12-01",
   servicesHub: "2026-11-23",
   locationsHub: "2026-09-15",
   gallery: "2026-11-24",
@@ -18,8 +18,8 @@ const UPDATED = {
   blogHub: "2026-08-05",
   about: "2026-11-26",
   contact: "2026-11-26",
-  services: "2026-11-30", // lib/servicesData.ts
-  locations: "2026-11-30", // lib/locationsData.ts
+  services: "2026-12-01", // lib/servicesData.ts
+  locations: "2026-12-01", // lib/locationsData.ts
   guides: "2026-11-24", // lib/guidesData.ts
 };
 

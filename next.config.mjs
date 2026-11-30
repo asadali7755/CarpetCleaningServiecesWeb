@@ -47,7 +47,9 @@ const nextConfig = {
         ["/guides/persian-rug-cleaning-guide", "/services/rug-cleaning"],
         ["/guides/commercial-carpet-cleaning-guide", "/services/commercial-carpet-cleaning"],
         ["/guides/carpet-care-tips-dubai", "/guides/how-often-clean-carpet-uae"],
-        ["/blog/sofa-cleaning-dubai-complete-guide", "/services/sofa-upholstery-cleaning"],
+        // Sofa cleaning has its own website; this site is carpet and rugs only.
+        ["/services/sofa-upholstery-cleaning", "https://sofashampooingdubai.com/"],
+        ["/blog/sofa-cleaning-dubai-complete-guide", "https://sofashampooingdubai.com/"],
       ].map(([source, destination]) => ({ source, destination, statusCode: 301 })),
     ];
   },

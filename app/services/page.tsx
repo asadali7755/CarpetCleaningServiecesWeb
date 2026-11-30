@@ -17,8 +17,8 @@ import { CLIPS, FRAMES, PAIRS } from "@/lib/media";
 import { waHref, SITE_URL } from "@/components/constants";
 
 export const metadata: Metadata = {
-  title: "Our Services — Carpet, Rug, Sofa & Mattress Cleaning",
-  description: "Carpet, rug, sofa and upholstery, mattress, office and curtain cleaning at your home or office in Dubai, Sharjah, Ajman and across the UAE. Free quote.",
+  title: "Our Services — Carpet & Rug Cleaning in Dubai and the UAE",
+  description: "Carpet shampoo, rug and Persian carpet cleaning, stain and odour removal and office carpets, at your home or office in Dubai, Sharjah and Ajman. Free quote.",
   alternates: { canonical: `${SITE_URL}/services` },
 };
 
@@ -32,8 +32,8 @@ export default function ServicesHub() {
           variant="center"
           crumbs={[{ label: "Home", href: "/" }, { label: "Services" }]}
           eyebrow="Our Services"
-          title="Carpet, Rug & Upholstery Cleaning Services"
-          lead="Carpet, rug and upholstery cleaning at your home or office across the UAE, with eco-friendly products that are safe for kids and pets."
+          title="Carpet & Rug Cleaning Services"
+          lead="Carpet and rug cleaning at your home or office across the UAE, with eco-friendly products that are safe for kids and pets."
           actions={
             <>
               <a className="rb-gold" href={waHref()} target="_blank" rel="noopener"><Icon name="whatsapp" /> WhatsApp</a>

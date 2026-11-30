@@ -34,5 +34,4 @@ export const SERVICE_MEDIA: Record<string, { clip?: Clip; pair?: BAPair; pairs?:
   "rug-cleaning": { clip: CLIPS.rug, pair: PAIRS.extraction },
   "persian-rug-cleaning-dubai": { clip: CLIPS.rug },
   "commercial-carpet-cleaning": { clip: CLIPS.office, pair: PAIRS.deep, pairs: [PAIRS.deep, PAIRS.spot] },
-  "sofa-upholstery-cleaning": {},
 };

@@ -120,10 +120,9 @@ function RequestCallModal({ onClose, onSent }: { onClose: () => void; onSent: (m
             <option value="">Select Service</option>
             <option value="Carpet Cleaning">Carpet Cleaning</option>
             <option value="Rug Cleaning">Rug Cleaning</option>
-            <option value="Sofa Cleaning">Sofa Cleaning</option>
-            <option value="Mattress Cleaning">Mattress Cleaning</option>
-            <option value="Curtain Cleaning">Curtain Cleaning</option>
-            <option value="Deep Cleaning">Deep Cleaning</option>
+                    <option value="Persian Carpet Cleaning">Persian Carpet Cleaning</option>
+                    <option value="Carpet Stain / Odour Removal">Carpet Stain / Odour Removal</option>
+                    <option value="Office Carpet Cleaning">Office Carpet Cleaning</option>
           </select>
           <button type="submit" className="modal-submit" disabled={loading}>
             {loading ? 'Sending...' : 'Call me back'}

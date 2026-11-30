@@ -119,10 +119,10 @@ const localBusiness = {
   sameAs: ["https://maps.google.com/?cid=6869714684941781181", "https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9", "https://servedubai.ae", FACEBOOK_URL, LINKEDIN_URL],
   knowsAbout: [
     "Carpet cleaning", "Carpet deep shampoo cleaning", "Rug cleaning", "Persian rug cleaning",
-    "Sofa and upholstery cleaning", "Carpet stain removal", "Carpet odour removal", "Office carpet cleaning",
+    "Carpet stain removal", "Carpet odour removal", "Office carpet cleaning", "Wall-to-wall carpet cleaning",
   ],
   makesOffer: [
-    "Carpet cleaning", "Rug cleaning", "Sofa and upholstery cleaning", "Carpet stain removal",
+    "Carpet cleaning", "Rug cleaning", "Persian carpet cleaning", "Carpet stain removal",
     "Carpet odour removal", "Office carpet cleaning",
   ].map((n) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
 };

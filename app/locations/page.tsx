@@ -15,7 +15,7 @@ import { PHONE_DISPLAY, PHONE_TEL, waHref, SITE_URL } from "@/components/constan
 
 export const metadata: Metadata = {
   title: "Service Areas — Carpet Cleaning Across the UAE",
-  description: "Carpet, rug, sofa and mattress cleaning at your home or office in all 7 emirates: Dubai, Sharjah, Ajman, Abu Dhabi, RAK, UAQ, Fujairah and Dibba.",
+  description: "Carpet and rug cleaning at your home or office in all 7 emirates: Dubai, Sharjah, Ajman, Abu Dhabi, RAK, UAQ, Fujairah and Dibba.",
   alternates: { canonical: `${SITE_URL}/locations` },
 };
 
@@ -30,7 +30,7 @@ export default function LocationsHub() {
           crumbs={[{ label: "Home", href: "/" }, { label: "Locations" }]}
           eyebrow="Locations"
           title="Serving All 7 Emirates, Including Dibba"
-          lead="Professional carpet, rug, sofa and mattress cleaning delivered to your doorstep — anywhere in the UAE."
+          lead="Professional carpet and rug cleaning at your doorstep — anywhere in the UAE."
           actions={
             <>
               <a className="rb-gold" href={waHref()} target="_blank" rel="noopener"><Icon name="whatsapp" /> Get Free Quote</a>

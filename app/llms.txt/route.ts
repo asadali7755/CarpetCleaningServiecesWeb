@@ -18,7 +18,7 @@ export function GET() {
   const lines: string[] = [
     `# ${BRAND} — Carpet Cleaning Dubai & UAE`,
     "",
-    `> ${BRAND} (also written Al Haya Carpet Cleaning) cleans carpets, rugs and sofas at homes, villas and offices in all seven UAE emirates. A trained, background-checked team comes to the customer's home or office and cleans on site with eco-friendly products that are safe for children and pets. Same-day slots are often available. Quotes are free: send a photo and the rough size on WhatsApp.`,
+    `> ${BRAND} (also written Al Haya Carpet Cleaning) cleans carpets and rugs at homes, villas and offices in all seven UAE emirates. A trained, background-checked team comes to the customer's home or office and cleans on site with eco-friendly products that are safe for children and pets. Same-day slots are often available. Quotes are free: send a photo and the rough size on WhatsApp.`,
     "",
     "## Contact",
     `- Phone / WhatsApp: ${PHONE_DISPLAY} (${PHONE_TEL})`,
@@ -28,7 +28,7 @@ export function GET() {
     `- Contact page: ${u("/contact")}`,
     "",
     "## Facts",
-    "- Service type: carpet cleaning, rug cleaning, sofa and upholstery cleaning, stain and odour removal, office carpet cleaning",
+    "- Service type: carpet cleaning, rug and Persian carpet cleaning, carpet stain and odour removal, office carpet cleaning (carpets and rugs only)",
     "- Where the work is done: at the customer's home or office (on site)",
     "- Team: trained and background-checked",
     "- Products: eco-friendly, safe for children and pets",

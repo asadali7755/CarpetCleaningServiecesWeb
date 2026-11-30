@@ -16,7 +16,7 @@ import { SITE_URL, PHONE_DISPLAY, PHONE_TEL, waHref } from "@/components/constan
 
 export const metadata: Metadata = {
   title: "About Us — Carpet Cleaning Team in the UAE",
-  description: "Al Haya cleans carpets, rugs and upholstery at homes and offices in all 7 UAE emirates, with a trained, background-checked team and eco-friendly products.",
+  description: "Al Haya cleans carpets and rugs at homes and offices in all 7 UAE emirates, with a trained, background-checked team and eco-friendly products.",
   alternates: { canonical: `${SITE_URL}/about` },
 };
 
@@ -24,7 +24,7 @@ const WHY = [
   { t: "Trained & background-checked crew", d: "Trained, background-checked technicians who come to your home or office.", icon: "shield" },
   { t: "Eco-friendly & safe", d: "Eco-friendly products that are safe for children and pets.", icon: "leaf" },
   { t: "Same-day slots", d: "Same-day slots are often available — ask on WhatsApp in the morning.", icon: "clock" },
-  { t: "We come to you", d: "Carpets, rugs and sofas are cleaned on site at your home or office.", icon: "thumbup" },
+  { t: "We come to you", d: "Carpets and rugs are cleaned on site at your home or office.", icon: "thumbup" },
   { t: "Free quote", d: "Send a photo on WhatsApp and get a free quote before anything is booked.", icon: "clipboard" },
   { t: "All of the UAE", d: "Coverage across all seven emirates, residential and commercial.", icon: "pin" },
 ];
@@ -40,7 +40,7 @@ export default function About() {
           crumbs={[{ label: "Home", href: "/" }, { label: "About Us" }]}
           eyebrow="About Al Haya"
           title="Trusted carpet care, across the UAE"
-          lead="Al Haya Carpet Services is an on-demand carpet, rug, sofa and mattress cleaning company built on one promise — spotless results and healthier homes, delivered fast and done right."
+          lead="Al Haya Carpet Services is an on-demand carpet and rug cleaning company built on one promise — spotless results and healthier homes, delivered fast and done right."
           actions={
             <>
               <a className="rb-gold" href={waHref()} target="_blank" rel="noopener"><Icon name="whatsapp" /> Get a free quote</a>
@@ -63,8 +63,8 @@ export default function About() {
               &ldquo;Cleaner carpets and healthier homes, done right at your door.&rdquo;
             </blockquote>
             <div className="mg-grid ab-text">
-              <p data-reveal="left">Carpets, rugs and upholstery trap dust, allergens and bacteria that ordinary vacuuming never reaches. We combine deep shampoo, extraction and careful stain treatment to bring your soft furnishings back to a fresh, clean condition.</p>
-              <p data-reveal="right">From a single rug to a full villa or a multi-floor office, our trained, background-checked crew brings the cleaning equipment and eco-friendly products to you and cleans carpets, rugs and sofas on site.</p>
+              <p data-reveal="left">Carpets and rugs trap dust, allergens and bacteria that ordinary vacuuming never reaches. We combine deep shampoo, extraction and careful stain treatment to bring them back to a fresh, clean condition.</p>
+              <p data-reveal="right">From a single rug to a full villa or a multi-floor office, our trained, background-checked crew brings the cleaning equipment and eco-friendly products to you and cleans carpets and rugs on site.</p>
             </div>
           </div>
         </section>

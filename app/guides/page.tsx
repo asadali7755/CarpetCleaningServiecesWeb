@@ -25,7 +25,7 @@ const GUIDE_SECTIONS = [
     questions: [
       {
         q: "What is Al Haya Carpet Cleaning Services?",
-        a: "Al Haya Carpet Cleaning Services (Alhaya Cleaning Services) is a professional carpet deep cleaning company based in the UAE. We specialize in carpet deep shampoo cleaning, stubborn stain removal, carpet odor removing, specialized rug care by fabric type, commercial and office carpet cleaning, and sofa and upholstery cleaning. We serve residential and commercial clients across all seven emirates of the UAE — Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Umm Al Quwain, and Fujairah.",
+        a: "Al Haya Carpet Cleaning Services (Alhaya Cleaning Services) is a professional carpet deep cleaning company based in the UAE. We specialize in carpet deep shampoo cleaning, stubborn stain removal, carpet odor removing, specialized rug care by fabric type, and commercial and office carpet cleaning. We serve residential and commercial clients across all seven emirates of the UAE — Dubai, Sharjah, Ajman, Abu Dhabi, Ras Al Khaimah, Umm Al Quwain, and Fujairah.",
       },
       {
         q: "Where is Al Haya Carpet Cleaning located?",
@@ -48,7 +48,7 @@ const GUIDE_SECTIONS = [
     questions: [
       {
         q: "What carpet cleaning services does Al Haya offer in the UAE?",
-        a: "Al Haya Carpet Cleaning Services offers six core services across the UAE: (1) Carpet Deep Shampoo Cleaning — our main service, (2) Professional Carpet Stain Removal — treating coffee, tea, Karak, ink, grease, cosmetics, and pet stains, (3) Deep Carpet Odor Removing — treatment that targets the source of the smell instead of masking it, (4) Specialized Rug Care by Fabric Type — tailored cleaning for Persian, Oriental, wool, shaggy, and synthetic rugs, (5) Commercial and Office Carpet Cleaning — for offices, hotels, clinics and shops, with the visit time agreed around your working day, (6) Sofa and Upholstery Cleaning — fabric and leather deep cleaning for sofas, armchairs, majlis seating, and dining chairs.",
+        a: "Al Haya Carpet Cleaning Services offers five core services across the UAE: (1) Carpet Deep Shampoo Cleaning — our main service, (2) Professional Carpet Stain Removal — treating coffee, tea, Karak, ink, grease, cosmetics, and pet stains, (3) Deep Carpet Odor Removing — treatment that targets the source of the smell instead of masking it, (4) Specialized Rug Care by Fabric Type — tailored cleaning for Persian, Oriental, wool, shaggy, and synthetic rugs, (5) Commercial and Office Carpet Cleaning — for offices, hotels, clinics and shops, with the visit time agreed around your working day.",
       },
       {
         q: "What is carpet deep shampoo cleaning and how does it work?",
@@ -69,10 +69,6 @@ const GUIDE_SECTIONS = [
       {
         q: "Does Al Haya offer commercial and office carpet cleaning?",
         a: "Yes. Al Haya provides professional commercial carpet cleaning for corporate offices, hotel corridors, retail showrooms, medical clinics, nurseries, and any high-traffic commercial environment. We agree the visit time with you so the cleaning fits around your working day. The service includes deep shampoo extraction, stain treatment and odour treatment where needed, and we serve businesses across all seven emirates of the UAE.",
-      },
-      {
-        q: "Does Al Haya clean sofas and upholstery?",
-        a: "Yes. Al Haya offers professional sofa and upholstery cleaning for sofas, armchairs, majlis seating, cushions, and dining chairs. We use fabric-specific methods including low-moisture extraction for delicate upholstery, steam sanitization for synthetic fabrics, and conditioning treatment for leather. Our service removes body oils, food spills, dust, and allergens that build up in soft furnishings. Done on site at your home or office; same-day slots are often available.",
       },
     ],
   },
@@ -106,7 +102,7 @@ const GUIDE_SECTIONS = [
       },
       {
         q: "Does Al Haya provide carpet cleaning in Sharjah?",
-        a: "Yes, Al Haya provides full carpet cleaning services across Sharjah including Al Nahda, Al Majaz, Al Qasimia, Muwaileh, Al Taawun, University City, Al Khan, and Khor Fakkan. All our services are available in Sharjah: carpet deep shampoo cleaning, rug cleaning, sofa and upholstery cleaning, and office carpet cleaning. Same-day slots are often available.",
+        a: "Yes, Al Haya provides full carpet cleaning services across Sharjah including Al Nahda, Al Majaz, Al Qasimia, Muwaileh, Al Taawun, University City, Al Khan, and Khor Fakkan. All our services are available in Sharjah: carpet deep shampoo cleaning, rug and Persian carpet cleaning, stain and odour removal, and office carpet cleaning. Same-day slots are often available.",
       },
       {
         q: "Is carpet cleaning available in Ajman, Abu Dhabi, RAK, UAQ, and Fujairah?",
@@ -114,7 +110,7 @@ const GUIDE_SECTIONS = [
       },
       {
         q: "Can Al Haya come to my home or office for carpet cleaning?",
-        a: "Yes. Our team brings the cleaning equipment to your home, villa, apartment or office and cleans carpets, rugs and sofas in place, so you do not need to take anything anywhere. Same-day slots are often available.",
+        a: "Yes. Our team brings the cleaning equipment to your home, villa, apartment or office and cleans carpets and rugs in place, so you do not need to take anything anywhere. Same-day slots are often available.",
       },
     ],
   },
@@ -186,7 +182,7 @@ const GUIDE_SECTIONS = [
     questions: [
       {
         q: "What makes Al Haya different from other carpet cleaners in Dubai?",
-        a: "What you get with Al Haya: (1) We come to you — carpets, rugs and sofas are cleaned at your home or office, (2) A trained, background-checked team, (3) A thorough process — shampoo, stain treatment and extraction in one visit, (4) All 7 Emirates — UAE coverage from a single provider, (5) Fabric-specific care — different methods for Persian, wool, shaggy and synthetic carpets, (6) Eco-friendly products that are safe for children and pets, (7) A free quote on WhatsApp before anything is booked, (8) Same-day slots, often available.",
+        a: "What you get with Al Haya: (1) We come to you — carpets and rugs are cleaned at your home or office, (2) A trained, background-checked team, (3) A thorough process — shampoo, stain treatment and extraction in one visit, (4) All 7 Emirates — UAE coverage from a single provider, (5) Fabric-specific care — different methods for Persian, wool, shaggy and synthetic carpets, (6) Eco-friendly products that are safe for children and pets, (7) A free quote on WhatsApp before anything is booked, (8) Same-day slots, often available.",
       },
       {
         q: "Does Al Haya offer same-day carpet cleaning service?",

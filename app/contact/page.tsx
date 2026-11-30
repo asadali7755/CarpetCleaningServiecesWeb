@@ -14,7 +14,7 @@ import QuoteCallSection from "@/components/QuoteCallSection";
 
 export const metadata: Metadata = {
   title: "Contact — Book Carpet Cleaning in the UAE",
-  description: "Book carpet, rug, sofa or mattress cleaning across Dubai, Sharjah, Ajman and the UAE. Call, WhatsApp or send us a message for a free quote.",
+  description: "Book carpet or rug cleaning across Dubai, Sharjah, Ajman and the UAE. Call, WhatsApp or send us a message for a free quote.",
   alternates: { canonical: `${SITE_URL}/contact` },
 };
 
