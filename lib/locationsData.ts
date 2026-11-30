@@ -37,6 +37,9 @@ export const LOCATIONS: Location[] = [
       { before: "Want your carpets washed at home? See", label: "carpet washing in Dubai", href: "/services/carpet-cleaning" },
       { before: "For Persian, wool and silk rugs, see", label: "rug cleaning in Dubai", href: "/services/rug-cleaning" },
       { before: "In a Marina or JBR tower? See", label: "carpet cleaning in Dubai Marina", href: "/locations/dubai/dubai-marina" },
+      { before: "Near the Sharjah border? See", label: "carpet cleaning in Al Qusais", href: "/locations/dubai/al-qusais" },
+      { before: "In Karama or Mankhool? See", label: "carpet cleaning in Bur Dubai", href: "/locations/dubai/bur-dubai" },
+      { before: "In a Downtown tower? See", label: "carpet cleaning in Downtown Dubai", href: "/locations/dubai/downtown-dubai" },
     ],
     intro: "Our trained, background-checked team cleans carpets and rugs at homes, villas and offices in every part of Dubai, from Marina and JLT towers to Jumeirah villas, Business Bay offices and Deira apartments. Here is what each area usually needs.",
     body: [

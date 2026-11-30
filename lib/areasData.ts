@@ -553,6 +553,169 @@ export const AREAS: Area[] = [
     ],
     updated: "2026-12-01",
   },
+  {
+    slug: "al-qusais",
+    parent: "dubai",
+    name: "Al Qusais",
+    altNames: ["Qusais", "Al Qusais 1", "Al Qusais 2"],
+    title: "Carpet Cleaning Al Qusais Dubai | Flats & Villas",
+    metaDesc: "Carpet and rug cleaning in Al Qusais, Dubai: family flats near the metro and villas in the residential sectors, cleaned at your home. Free WhatsApp quote.",
+    h1: "Carpet Cleaning in Al Qusais, Dubai",
+    intro: "Carpet and rug cleaning in Al Qusais, Dubai — family flats along Damascus Street and near the metro, and villas in the residential sectors close to the Sharjah border. Our trained, background-checked team comes to you and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Family flats", "Villas", "Rugs", "Same-day slots"],
+    seeAlso: [
+      { before: "For coffee, karak and pet stains, see", label: "Carpet stain removal", href: "/services/stain-removal" },
+    ],
+    highlights: [
+      { t: "We come to you", d: "Flats and villas across Al Qusais — the carpet is cleaned where it lies." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Al Qusais flats",
+        fig: "strip",
+        paras: [
+          "Al Qusais is one of Dubai's busiest family areas, with apartment buildings along Damascus Street and Amman Street, near the metro stations and right next to Al Nahda and the Sharjah border. Many flats have fitted carpet in the bedrooms that is walked on all day by children and guests.",
+          "Dust from the main roads, the Al Qusais industrial area and nearby building sites settles deep into the pile. We vacuum out the loose sand, [treat stains and spots](/services/stain-removal), then deep shampoo and rinse the carpet with our extraction machine so the dirt comes out with the water.",
+        ],
+      },
+      {
+        h2: "Villas and rugs in the residential sectors",
+        fig: "rug",
+        paras: [
+          "The residential parts of Al Qusais and nearby Muhaisnah and Al Twar have family villas with large living-room rugs and carpeted majlis rooms. Rugs are vacuumed on both sides to get the sand out of the base, then cleaned with a method that suits the fibre — see [rug cleaning](/services/rug-cleaning) and, for handmade rugs, [Persian carpet cleaning](/services/persian-rug-cleaning-dubai).",
+        ],
+      },
+      {
+        h2: "Odours and moving out",
+        paras: [
+          "Cooking, pet and damp smells settle into carpets in closed-up flats; for these we add [odour treatment](/services/odor-removal). Moving out of an Al Qusais flat, or getting one ready for new tenants? Send photos of each room on WhatsApp for one quote.",
+        ],
+      },
+    ],
+    clip: "fitted",
+    pairs: ["shampoo", "spot", "extraction"],
+    nearby: ["Al Nahda (Dubai)", "Muhaisnah", "Al Twar", "Mirdif", "Al Nahda (Sharjah)", "Deira"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Qusais, Dubai?", a: "Yes. We clean carpets and rugs in flats and villas across Al Qusais, Muhaisnah and Al Twar. Our team comes to you and cleans on site." },
+      { q: "How much does carpet cleaning cost in Al Qusais?", a: "It depends on the size of the carpet, its fibre and how dirty or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
+      { q: "Can I book for the same day in Al Qusais?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
+      { q: "Do you clean rugs in Al Qusais villas?", a: "Yes. Wool, viscose, machine-made and handmade Persian rugs are cleaned at your villa with a method that suits each one." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
+    ],
+    updated: "2026-12-01",
+  },
+  {
+    slug: "bur-dubai",
+    parent: "dubai",
+    name: "Bur Dubai",
+    altNames: ["Al Karama", "Mankhool", "Al Raffa"],
+    title: "Carpet Cleaning Bur Dubai & Karama | At Your Home",
+    metaDesc: "Carpet and rug cleaning in Bur Dubai, Karama, Mankhool and Al Raffa: older flats, fitted carpet and rugs, cleaned at your home. Free quote on WhatsApp.",
+    h1: "Carpet Cleaning in Bur Dubai & Karama",
+    intro: "Carpet and rug cleaning in Bur Dubai — Al Raffa, Mankhool, Al Karama, Oud Metha and the streets around Al Fahidi. Our trained, background-checked team comes up to your flat and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Older buildings", "Family flats", "Rugs", "Same-day slots"],
+    seeAlso: [
+      { before: "Want your carpets washed at home? See", label: "Carpet washing in Dubai", href: "/services/carpet-cleaning" },
+    ],
+    highlights: [
+      { t: "We come up to you", d: "Portable machines go up in the lift or stairs — nothing leaves the building." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Old fitted carpet in Bur Dubai flats",
+        fig: "strip",
+        paras: [
+          "Bur Dubai, Karama and Mankhool have many older apartment buildings where the same fitted carpet has been down for years and through several tenants. Years of sand, dust and spills pack the pile flat, the walkways turn dark grey, and the carpet smells stale even after vacuuming.",
+          "A deep shampoo and rinse brings much of that back. We vacuum out the sand, [treat stains and spots](/services/stain-removal), work a cleaning shampoo into the pile with a rotary machine, then extract the dirty water so the carpet is clean down to the base.",
+        ],
+      },
+      {
+        h2: "Busy streets, dust and smells",
+        paras: [
+          "These are some of the busiest streets in the city: traffic, shops and restaurants on the ground floor mean dust and cooking smells find their way into the flats above. Where a carpet still smells after a deep clean, we add [odour treatment](/services/odor-removal) to deal with the source.",
+          "Older buildings sometimes have narrow stairs or small lifts. Our machines are portable, so we can reach most flats; tell us the building and floor when you book.",
+        ],
+      },
+      {
+        h2: "Rugs and moving out",
+        fig: "rug",
+        paras: [
+          "Living-room and prayer rugs are checked for fibre and colour first and cleaned with a method that suits them ([rug cleaning](/services/rug-cleaning)). Tenants moving out of a Bur Dubai or Karama flat can send photos of each room on WhatsApp for one quote before handing back the keys.",
+        ],
+      },
+    ],
+    clip: "fitted",
+    pairs: ["deep", "shampoo", "spot"],
+    nearby: ["Al Karama", "Mankhool", "Al Raffa", "Oud Metha", "Al Jafiliya", "Deira"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Bur Dubai?", a: "Yes. We clean carpets and rugs in flats across Bur Dubai, Al Raffa, Mankhool, Al Karama and Oud Metha. Our team comes up to your flat and cleans on site." },
+      { q: "Can you clean an old, very dirty carpet?", a: "Usually it improves a lot. A deep shampoo and extraction lifts packed-down dirt and brings back much of the colour; we tell you honestly from the photos what to expect." },
+      { q: "How much does carpet cleaning cost in Bur Dubai or Karama?", a: "It depends on the size of the carpet, its fibre and how dirty it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
+      { q: "My building has no big lift — can you still come?", a: "Usually yes. Our machines are portable. Tell us the building and floor when you book and we plan the visit." },
+      { q: "Can I book for the same day in Bur Dubai?", a: "Same-day slots are often available. Message us on WhatsApp with your area and a photo, and we tell you the first free time." },
+    ],
+    updated: "2026-12-01",
+  },
+  {
+    slug: "downtown-dubai",
+    parent: "dubai",
+    name: "Downtown Dubai",
+    altNames: ["Downtown", "Business Bay"],
+    title: "Carpet Cleaning Downtown Dubai & Business Bay",
+    metaDesc: "Carpet and rug cleaning in Downtown Dubai and Business Bay: tower apartments, designer rugs and office carpets, cleaned on site. Free quote on WhatsApp.",
+    h1: "Carpet Cleaning in Downtown Dubai & Business Bay",
+    intro: "Carpet and rug cleaning in Downtown Dubai and Business Bay — high-rise apartments around the Burj Khalifa and Dubai Mall, designer and silk-look rugs, and office carpets in the Business Bay towers. Our trained, background-checked team comes up to you and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Tower apartments", "Designer rugs", "Offices", "Same-day slots"],
+    seeAlso: [
+      { before: "For offices and carpet tiles, see", label: "Office carpet cleaning", href: "/services/commercial-carpet-cleaning" },
+    ],
+    highlights: [
+      { t: "We come up to you", d: "Portable machines go up in the service lift — nothing leaves the building." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home or office." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpets and rugs in Downtown apartments",
+        fig: "rug",
+        paras: [
+          "Most Downtown homes are tower apartments with hard floors and one or two statement rugs, plus fitted carpet in some bedrooms. Many of these rugs are viscose or silk-look, which lose their shine and can turn brown if they get too wet, so we check the fibre first and use very little water on them.",
+          "Wool, machine-made and handmade Persian rugs each get their own method — see [rug cleaning](/services/rug-cleaning) and [Persian carpet cleaning](/services/persian-rug-cleaning-dubai). Fitted carpets are vacuumed, stain-treated and deep shampooed in place.",
+        ],
+      },
+      {
+        h2: "Building access in the towers",
+        paras: [
+          "Downtown and Business Bay towers have rules for contractors — the service lift, loading bay, parking and sometimes an access permit from building management. Tell us the building name and its rules when you book and we plan the visit around them.",
+        ],
+      },
+      {
+        h2: "Office carpets in Business Bay",
+        fig: "office",
+        paras: [
+          "Business Bay offices have carpet tiles that get grey traffic lanes from reception to the meeting rooms, and coffee spills by the pantry. We clean office carpets on site and agree the visit time so it fits around your working day — see [office carpet cleaning](/services/commercial-carpet-cleaning).",
+        ],
+      },
+    ],
+    clip: "office",
+    pairs: ["spot", "extraction", "deep"],
+    nearby: ["Business Bay", "DIFC", "Al Wasl", "City Walk", "Jumeirah", "Al Quoz"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Downtown Dubai?", a: "Yes. We clean carpets and rugs in Downtown Dubai and Business Bay apartments and offices. Our team comes up to you and cleans on site." },
+      { q: "Can you clean a viscose or silk-look rug?", a: "Yes, with care. Viscose loses its shine and can brown if it gets too wet, so we check the fibre first and use a gentle, low-moisture method." },
+      { q: "Do you clean office carpets in Business Bay?", a: "Yes. We clean office carpet tiles and agree the visit time with you so the work fits around your working day." },
+      { q: "Can your team get into my tower?", a: "Tell us the building name and any rules for contractors, such as the service lift, parking or an access permit. We plan the visit around them; our machines are portable." },
+      { q: "How much does carpet cleaning cost in Downtown Dubai?", a: "It depends on the size of the carpet or rug, its fibre and how dirty it is. Send a photo on WhatsApp and we reply with a free quote." },
+    ],
+    updated: "2026-12-01",
+  },
 ];
 
 export function getArea(parent: string, slug: string): Area | undefined {
