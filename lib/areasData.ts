@@ -497,6 +497,62 @@ export const AREAS: Area[] = [
     ],
     updated: "2026-12-01",
   },
+  {
+    slug: "khalifa-city",
+    parent: "abu-dhabi",
+    name: "Khalifa City",
+    altNames: ["Khalifa City A", "Madinat Khalifa"],
+    title: "Carpet Cleaning Khalifa City Abu Dhabi | Villas & Rugs",
+    metaDesc: "Carpet and rug cleaning in Khalifa City, Abu Dhabi: villa carpets, big rugs, Persian and majlis carpets, cleaned at your home. Free quote on WhatsApp.",
+    h1: "Carpet Cleaning in Khalifa City, Abu Dhabi",
+    intro: "Carpet and rug cleaning in Khalifa City, Abu Dhabi — family villas with large living-room rugs, carpeted majlis rooms and fitted carpet in the bedrooms. Our trained, background-checked team comes to your villa and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Villas", "Large rugs", "Majlis carpets", "Same-day slots"],
+    seeAlso: [
+      { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+    ],
+    highlights: [
+      { t: "We come to your villa", d: "Every room in one visit — the carpets are cleaned where they lie." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send photos of each room. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Khalifa City villas",
+        fig: "strip",
+        paras: [
+          "Khalifa City is mostly family villas, close to the airport road, Al Raha and Masdar City. Villas here have more carpet than a flat: fitted carpet in the bedrooms and on the stairs, a big rug in the living room and often a carpeted majlis for guests.",
+          "Being further inland, Khalifa City gets a lot of fine desert sand. It blows in through doors and on shoes, and settles deep in the pile where a home vacuum cannot reach it; the carpet packs down, the walkways go grey and the colours look dull.",
+          "We vacuum out the loose sand first, [treat stains and spots](/services/stain-removal), then deep shampoo and rinse every carpet with our extraction machine so the sand and dirt come out with the water. Stairs and landings are done by hand.",
+        ],
+      },
+      {
+        h2: "Large rugs and Persian carpets",
+        fig: "rug",
+        paras: [
+          "Many Khalifa City homes have large wool or handmade rugs. Sand trapped at the base of a rug cuts the fibres every time someone walks on it, so we vacuum both sides before cleaning.",
+          "Machine-made and wool rugs get a full shampoo and rinse. Handmade Persian rugs get a dye test on a hidden corner, a gentle low-moisture wash and the fringe combed straight ([Persian carpet cleaning](/services/persian-rug-cleaning-dubai)). Viscose rugs, which brown if they get too wet, are cleaned with very little water.",
+        ],
+      },
+      {
+        h2: "Majlis carpets, kids and pets",
+        paras: [
+          "The majlis carpet sees guests, coffee and food; children's rooms see spills and pets bring accidents and smells. We treat each stain with a product that suits it and add [odour treatment](/services/odor-removal) where a smell has soaked into the backing, using eco-friendly products that are safe for children and pets.",
+        ],
+      },
+    ],
+    clip: "rug",
+    pairs: ["extraction", "deep", "spot"],
+    nearby: ["Shakhbout City", "Mohamed Bin Zayed City", "Al Raha Gardens", "Al Reef", "Masdar City", "Mussafah", "Yas Island"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Khalifa City, Abu Dhabi?", a: "Yes. We clean fitted carpets, stairs, large rugs, Persian rugs and majlis carpets at villas across Khalifa City. Our team comes to your villa and cleans on site." },
+      { q: "Can you clean all the carpets in a villa in one visit?", a: "Yes. Send photos of each room on WhatsApp and we quote for the whole villa, then clean every room, the stairs and the rugs in the same visit." },
+      { q: "Can you clean a Persian rug at my villa?", a: "Yes. We test the dyes on a hidden corner first, then clean the rug with a gentle low-moisture method and comb the fringe straight." },
+      { q: "How much does carpet cleaning cost in Khalifa City?", a: "It depends on how many rooms and rugs there are, the fibre and how dirty they are. Send photos on WhatsApp and we reply with a free quote." },
+      { q: "Do you also cover Shakhbout City and MBZ City?", a: "Yes. We clean carpets in Shakhbout City (Khalifa City B), Mohamed Bin Zayed City, Al Raha Gardens, Al Reef and the rest of Abu Dhabi." },
+    ],
+    updated: "2026-12-01",
+  },
 ];
 
 export function getArea(parent: string, slug: string): Area | undefined {
