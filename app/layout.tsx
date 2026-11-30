@@ -12,6 +12,8 @@ import {
   PHONE_TEL,
   EMAIL,
   EMIRATE_NAMES,
+  FACEBOOK_URL,
+  LINKEDIN_URL,
 } from "@/components/constants";
 
 const playfair = Playfair_Display({
@@ -87,7 +89,9 @@ export const metadata: Metadata = {
 const localBusiness = {
   "@context": "https://schema.org",
   "@type": "LocalBusiness",
+  "@id": `${SITE_URL}/#business`,
   name: BRAND,
+  alternateName: ["Al Haya Carpet Cleaning", "Al Haya Carpet Cleaning Services", "Alhaya Carpet Cleaning"],
   description:
     "Professional carpet deep shampoo cleaning at your home or office. Residential and commercial carpet cleaning, stubborn stain removal and odour treatment across all UAE Emirates.",
   url: SITE_URL,
@@ -109,7 +113,15 @@ const localBusiness = {
   },
   areaServed: EMIRATE_NAMES.map((n) => ({ "@type": "City", name: n })),
   hasMap: "https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9",
-  sameAs: ["https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9"],
+  sameAs: ["https://maps.app.goo.gl/Q4Qjx7GFZKZ1DSfz9", FACEBOOK_URL, LINKEDIN_URL],
+  knowsAbout: [
+    "Carpet cleaning", "Carpet deep shampoo cleaning", "Rug cleaning", "Persian rug cleaning",
+    "Sofa and upholstery cleaning", "Carpet stain removal", "Carpet odour removal", "Office carpet cleaning",
+  ],
+  makesOffer: [
+    "Carpet cleaning", "Rug cleaning", "Sofa and upholstery cleaning", "Carpet stain removal",
+    "Carpet odour removal", "Office carpet cleaning",
+  ].map((n) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: n } })),
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
