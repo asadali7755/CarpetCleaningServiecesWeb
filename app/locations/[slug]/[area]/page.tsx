@@ -137,11 +137,18 @@ export default async function AreaPage({ params }: { params: Params }) {
           }
           chips={a.chips}
           media={
+            a.heroPair ? (
+              <div className="ph-frame-ba">
+                <BeforeAfter pairs={[PAIRS[a.heroPair]]} />
+                <span className="ph-float-card"><Icon name="leaf" /> Real job — drag to compare</span>
+              </div>
+            ) : (
             <div className="ph-frame ph-frame-video">
               <AutoVideo src={clip.src} poster={clip.poster} label={clip.label} eager />
               <span className="rh-live"><i /> Real job video</span>
               <span className="ph-float-card"><Icon name="leaf" /> Eco-friendly, safe for kids &amp; pets</span>
             </div>
+            )
           }
         />
 

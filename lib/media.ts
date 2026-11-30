@@ -9,6 +9,12 @@ export const CLIPS: Record<string, Clip> = {
   rug: { src: "/media/rug-shampoo-machine-dubai.mp4", poster: "/media/rug-shampoo-machine-dubai-poster.webp", label: "Rotary shampoo on a living-room rug", tag: "Rug shampoo" },
   fitted: { src: "/media/fitted-carpet-extraction-dubai.mp4", poster: "/media/fitted-carpet-extraction-dubai-poster.webp", label: "Hot-water extraction on a fitted carpet", tag: "Extraction" },
   office: { src: "/media/office-carpet-shampoo-uae.mp4", poster: "/media/office-carpet-shampoo-uae-poster.webp", label: "Shampoo machine on an office carpet", tag: "Office carpet" },
+  hallway: { src: "/media/hallway-carpet-extraction-uae.mp4", poster: "/media/hallway-carpet-extraction-uae-poster.webp", label: "Technician rinsing a hallway carpet with an extraction wand", tag: "Extraction" },
+  rugClose: { src: "/media/rug-rotary-shampoo-closeup-uae.mp4", poster: "/media/rug-rotary-shampoo-closeup-uae-poster.webp", label: "Close-up of a rotary machine shampooing a rug", tag: "Rug shampoo" },
+  rugRoom: { src: "/media/living-room-rug-shampoo-uae.mp4", poster: "/media/living-room-rug-shampoo-uae-poster.webp", label: "Shampooing a large living-room rug", tag: "Rug shampoo" },
+  rugWide: { src: "/media/rug-shampoo-wide-room-uae.mp4", poster: "/media/rug-shampoo-wide-room-uae-poster.webp", label: "Rotary shampoo on a big rug in a villa living room", tag: "Rug shampoo" },
+  stairs: { src: "/media/stair-landing-carpet-shampoo-uae.mp4", poster: "/media/stair-landing-carpet-shampoo-uae-poster.webp", label: "Shampooing the carpet on a stair landing", tag: "Carpet shampoo" },
+  greyRotary: { src: "/media/grey-carpet-rotary-scrub-uae.mp4", poster: "/media/grey-carpet-rotary-scrub-uae-poster.webp", label: "Rotary scrub on a grey fitted carpet", tag: "Carpet shampoo" },
 };
 
 export const PAIRS: Record<string, BAPair> = {

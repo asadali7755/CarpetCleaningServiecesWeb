@@ -27,7 +27,10 @@ export interface Area {
   // Links shown above the chapters, after the link back to the emirate page.
   seeAlso: { before: string; label: string; href: string }[];
   sections: AreaSection[];
-  clip: "rug" | "fitted" | "office";
+  // Hero media: a real job clip (keys of CLIPS in lib/media.ts). Give each
+  // area page its own clip, or set heroPair to show a real before/after.
+  clip: "rug" | "fitted" | "office" | "hallway" | "rugClose" | "rugRoom" | "rugWide" | "stairs" | "greyRotary";
+  heroPair?: "extraction" | "shampoo" | "spot" | "deep";
   pairs: ("extraction" | "shampoo" | "spot" | "deep")[];
   nearby: string[];
   faqs: Faq[];
@@ -207,7 +210,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "fitted",
+    clip: "hallway",
     pairs: ["shampoo", "spot", "extraction"],
     nearby: ["Al Taawun", "Al Khan", "Al Qasimia", "Muwaileh", "Al Nahda (Dubai)", "Al Qusais", "Al Mamzar"],
     faqs: [
@@ -262,7 +265,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "rug",
+    clip: "rugRoom",
     pairs: ["spot", "shampoo", "deep"],
     nearby: ["University City", "Al Zahia", "Al Rahmaniya", "Al Nahda", "Al Taawun", "Industrial Area"],
     faqs: [
@@ -320,7 +323,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "fitted",
+    clip: "stairs",
     pairs: ["shampoo", "spot", "extraction"],
     nearby: ["Al Rashidiya", "Al Jurf", "Al Rumailah", "Ajman Corniche", "Al Nahda (Sharjah)", "Al Khan (Sharjah)"],
     faqs: [
@@ -376,7 +379,8 @@ export const AREAS: Area[] = [
       },
     ],
     clip: "fitted",
-    pairs: ["extraction", "spot", "deep"],
+    heroPair: "extraction",
+    pairs: ["spot", "deep"],
     nearby: ["Ajman Corniche", "Al Nuaimiya", "Al Rumailah", "Al Bustan", "Al Nakhil", "Al Jurf"],
     faqs: [
       { q: "Do you offer carpet cleaning in Al Rashidiya, Ajman?", a: "Yes. We clean carpets and rugs in the Rashidiya Towers and the other apartment buildings across Al Rashidiya. Our team comes up to your flat and cleans on site." },
@@ -430,7 +434,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "fitted",
+    clip: "greyRotary",
     pairs: ["extraction", "shampoo", "spot"],
     nearby: ["Al Nahda", "Al Majaz", "Al Qasimia", "Al Mamzar (Dubai)", "Al Nahda (Dubai)", "Muwaileh"],
     faqs: [
@@ -485,7 +489,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "rug",
+    clip: "rugClose",
     pairs: ["deep", "shampoo", "spot"],
     nearby: ["Al Qasimia", "Al Taawun", "Al Khan", "Al Nahda", "Abu Shagara", "Al Butina"],
     faqs: [
@@ -541,7 +545,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "rug",
+    clip: "rugWide",
     pairs: ["extraction", "deep", "spot"],
     nearby: ["Shakhbout City", "Mohamed Bin Zayed City", "Al Raha Gardens", "Al Reef", "Masdar City", "Mussafah", "Yas Island"],
     faqs: [
@@ -596,7 +600,8 @@ export const AREAS: Area[] = [
       },
     ],
     clip: "fitted",
-    pairs: ["shampoo", "spot", "extraction"],
+    heroPair: "shampoo",
+    pairs: ["spot", "extraction"],
     nearby: ["Al Nahda (Dubai)", "Muhaisnah", "Al Twar", "Mirdif", "Al Nahda (Sharjah)", "Deira"],
     faqs: [
       { q: "Do you offer carpet cleaning in Al Qusais, Dubai?", a: "Yes. We clean carpets and rugs in flats and villas across Al Qusais, Muhaisnah and Al Twar. Our team comes to you and cleans on site." },
@@ -651,7 +656,8 @@ export const AREAS: Area[] = [
       },
     ],
     clip: "fitted",
-    pairs: ["deep", "shampoo", "spot"],
+    heroPair: "deep",
+    pairs: ["shampoo", "spot"],
     nearby: ["Al Karama", "Mankhool", "Al Raffa", "Oud Metha", "Al Jafiliya", "Deira"],
     faqs: [
       { q: "Do you offer carpet cleaning in Bur Dubai?", a: "Yes. We clean carpets and rugs in flats across Bur Dubai, Al Raffa, Mankhool, Al Karama and Oud Metha. Our team comes up to your flat and cleans on site." },
@@ -704,7 +710,7 @@ export const AREAS: Area[] = [
         ],
       },
     ],
-    clip: "office",
+    clip: "rug",
     pairs: ["spot", "extraction", "deep"],
     nearby: ["Business Bay", "DIFC", "Al Wasl", "City Walk", "Jumeirah", "Al Quoz"],
     faqs: [

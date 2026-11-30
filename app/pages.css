@@ -55,6 +55,8 @@
 }
 .ph-frame-video { aspect-ratio: 4 / 5; max-height: 640px; margin-left: auto; width: min(100%, 470px); }
 .ph-frame-img { aspect-ratio: 4 / 3.6; }
+.ph-frame-ba { position: relative; width: min(100%, 470px); margin-left: auto; }
+.ph-frame-ba .ph-float-card { bottom: -14px; }
 .ph-frame-img img { object-fit: cover; }
 .ph-float-card {
   position: absolute; left: 16px; bottom: 16px; display: inline-flex; align-items: center; gap: 8px;
@@ -315,7 +317,7 @@
 @media (max-width: 1080px) {
   .ph-split-grid, .ph-banner-inner, .ar-grid, .fq-grid, .zz-row, .bl-feature { grid-template-columns: 1fr; }
   .zz-row:nth-child(even) .zz-media { order: 0; }
-  .ph-frame-video { margin: 0 auto; }
+  .ph-frame-video, .ph-frame-ba { margin: 0 auto; }
   .ar-side, .fq-head { position: static; }
   .ps-list { grid-template-columns: repeat(2, 1fr); row-gap: 34px; }
   .ps-list::before { display: none; }
