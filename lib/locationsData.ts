@@ -64,6 +64,8 @@ export const LOCATIONS: Location[] = [
     seeAlso: [
       { before: "For sofas, armchairs and majlis seating, see", label: "sofa and upholstery cleaning", href: "/services/sofa-upholstery-cleaning" },
       { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+      { before: "In an Al Nahda tower? See", label: "carpet cleaning in Al Nahda", href: "/locations/sharjah/al-nahda" },
+      { before: "Near University City? See", label: "carpet cleaning in Muwaileh", href: "/locations/sharjah/muwaileh" },
     ],
     intro: "Carpet cleaning in Sharjah, plus sofa, rug and majlis cleaning, done at your home or office. Our trained, background-checked team covers Al Nahda, Al Taawun, Al Khan, Al Majaz, Al Qasimia, Muwaileh and the rest of Sharjah, with eco-friendly products that are safe for children and pets. Same-day slots are often available.",
     body: [

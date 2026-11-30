@@ -164,6 +164,118 @@ export const AREAS: Area[] = [
     ],
     updated: "2026-11-26",
   },
+  {
+    slug: "al-nahda",
+    parent: "sharjah",
+    name: "Al Nahda",
+    title: "Carpet & Sofa Cleaning Al Nahda Sharjah | At Your Home",
+    metaDesc: "Carpet, sofa and rug cleaning in Al Nahda, Sharjah: apartments and family flats near Sahara Centre, cleaned at your home. Free quote on WhatsApp.",
+    h1: "Carpet & Sofa Cleaning in Al Nahda, Sharjah",
+    intro: "Carpet, sofa and rug cleaning in Al Nahda, Sharjah — the tower apartments and family flats around Sahara Centre and the Dubai border. Our trained, background-checked team comes up to your flat and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Apartments", "Family flats", "Sofas & carpets", "Same-day slots"],
+    seeAlso: [
+      { before: "For sofas, armchairs and majlis seating, see", label: "Sofa and upholstery cleaning", href: "/services/sofa-upholstery-cleaning" },
+    ],
+    highlights: [
+      { t: "We come up to you", d: "Portable machines go up in the lift, so carpets and sofas are cleaned in your flat." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Al Nahda apartments",
+        fig: "strip",
+        paras: [
+          "Al Nahda in Sharjah is mostly tall residential towers along Al Nahda Street and around Sahara Centre, right next to the Dubai border. Many of the flats are home to families, often with more people than rooms, so carpets in the bedrooms and the living room get walked on all day.",
+          "Dust from the busy roads and the building sites nearby comes in through balconies and on shoes, and with the AC running most of the year it settles deep in the carpet. The walkway from the door to the kitchen turns grey first, and spills from cooking and tea leave dark spots that a home vacuum cannot lift.",
+          "We vacuum out the loose dust first, [treat stains and spots](/services/stain-removal), then deep shampoo the carpet and rinse it with our extraction machine so the dirt and most of the water come out together.",
+        ],
+      },
+      {
+        h2: "Sofa cleaning in Al Nahda",
+        paras: [
+          "In a busy family flat the sofa is used for everything — eating, sleeping, guests and children playing. Fabric sofas collect body oil on the arms and headrests, food and karak spills on the seats, and dust in the seams, and light fabrics turn dull within months.",
+          "We clean fabric sofas, armchairs and dining chairs at your home: the cushions and crevices are vacuumed, stains are treated first, then the fabric is cleaned with upholstery tools and the dirty water is taken back out. The carpets and the sofa can be done in the same visit. More on our [sofa and upholstery cleaning](/services/sofa-upholstery-cleaning) page.",
+        ],
+      },
+      {
+        h2: "Rugs, odours and moving out",
+        fig: "rug",
+        paras: [
+          "Many Al Nahda homes have a large rug in the living room. We check the fibre and colours first and choose a gentle method for wool, viscose or Persian-style rugs — see [rug cleaning](/services/rug-cleaning).",
+          "Cooking, smoke and damp smells stay in carpets in closed-up flats; for these we add [odour treatment](/services/odor-removal). Tenants moving out of an Al Nahda flat, and landlords getting one ready for new tenants, can send photos of each room on WhatsApp for one quote.",
+        ],
+      },
+    ],
+    clip: "fitted",
+    pairs: ["shampoo", "spot", "extraction"],
+    nearby: ["Al Taawun", "Al Khan", "Al Qasimia", "Muwaileh", "Al Nahda (Dubai)", "Al Qusais", "Al Mamzar"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Nahda, Sharjah?", a: "Yes. We clean carpets, rugs and sofas in apartments and family flats across Al Nahda, Sharjah, including the towers around Sahara Centre. Our team comes up to your flat and cleans on site." },
+      { q: "How much does carpet or sofa cleaning cost in Al Nahda?", a: "It depends on the size of the carpet or sofa, the fabric and how dirty or stained it is. Send a photo on WhatsApp and we reply with a free quote for your flat in Al Nahda." },
+      { q: "Can you clean my sofa and carpets in one visit?", a: "Yes. Carpets, rugs, sofas and dining chairs can all be cleaned in the same visit to your Al Nahda flat." },
+      { q: "Can I book for the same day in Al Nahda?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
+      { q: "Do you also cover Al Nahda in Dubai?", a: "Yes. We clean in both Al Nahda Sharjah and Al Nahda Dubai, as well as nearby Al Qusais, Al Taawun and Al Khan." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
+    ],
+    updated: "2026-11-30",
+  },
+  {
+    slug: "muwaileh",
+    parent: "sharjah",
+    name: "Muwaileh",
+    title: "Carpet Cleaning Muwaileh Sharjah | Apartments & Villas",
+    metaDesc: "Carpet, rug and sofa cleaning in Muwaileh, Sharjah: apartments near University City, Muwaileh villas and Al Zahia homes, cleaned on site. Free quote.",
+    h1: "Carpet Cleaning in Muwaileh, Sharjah",
+    intro: "Carpet, rug and sofa cleaning in Muwaileh, Sharjah — newer apartment buildings near University City, villas in Muwaileh Suburb and family homes towards Al Zahia. Our trained, background-checked team comes to you and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Apartments", "Villas", "Student flats", "Same-day slots"],
+    seeAlso: [
+      { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+    ],
+    highlights: [
+      { t: "We come to you", d: "Flats, villas and townhouses in Muwaileh — the carpet is cleaned where it lies." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products, safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Muwaileh apartments",
+        fig: "strip",
+        paras: [
+          "Muwaileh Commercial has grown fast, with newer apartment buildings close to University City and the main roads out of Sharjah. Many of these flats have light-coloured fitted carpet that shows every mark, and many are shared by students or young families who move in and out often.",
+          "Light carpet needs care: if you clean only the stain, the cleaned spot can end up brighter than the rest of the room. We [treat stains and spots](/services/stain-removal) first and then deep shampoo and extract the whole carpet, so the colour stays even from wall to wall.",
+        ],
+      },
+      {
+        h2: "Villas, rugs and majlis in Muwaileh Suburb",
+        fig: "rug",
+        paras: [
+          "Muwaileh Suburb and the newer communities towards Al Zahia have family villas and townhouses with bigger rooms, large living-room rugs and often a majlis with floor seating. These homes see a lot of fine desert sand, because the area is on the edge of the city.",
+          "We vacuum both sides of rugs to get the sand out of the base, then clean each rug with a method that suits its fibre — wool, viscose, machine-made or a handmade Persian, which gets a dye test and a gentle low-moisture wash ([Persian carpet cleaning](/services/persian-rug-cleaning-dubai)). Majlis cushions and sofas are cleaned on site in the same visit.",
+        ],
+      },
+      {
+        h2: "Moving in or out of a Muwaileh flat",
+        paras: [
+          "With so many rented flats and student homes, a lot of our Muwaileh jobs are at move-out or move-in. A deep carpet clean before handing back the keys, or before your furniture arrives, removes the previous tenant's dust, stains and smells. For pet or smoke smells we add [odour treatment](/services/odor-removal).",
+        ],
+      },
+    ],
+    clip: "rug",
+    pairs: ["spot", "shampoo", "deep"],
+    nearby: ["University City", "Al Zahia", "Al Rahmaniya", "Al Nahda", "Al Taawun", "Industrial Area"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Muwaileh, Sharjah?", a: "Yes. We clean carpets, rugs and sofas in apartments in Muwaileh Commercial, villas in Muwaileh Suburb and homes towards Al Zahia and University City. Our team comes to you and cleans on site." },
+      { q: "How much does carpet cleaning cost in Muwaileh?", a: "It depends on the size of the carpet, its fibre and how dirty or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
+      { q: "Do you clean carpets before moving in or out?", a: "Yes. Send photos of each room on WhatsApp and we quote for the whole flat or villa, so the carpets are clean before you hand back the keys or move your furniture in." },
+      { q: "Can you clean light-coloured carpet without leaving patches?", a: "Yes. We treat the stains first and then clean the whole carpet, so the cleaned areas do not stand out from the rest of the room." },
+      { q: "Can I book for the same day in Muwaileh?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
+    ],
+    updated: "2026-11-30",
+  },
 ];
 
 export function getArea(parent: string, slug: string): Area | undefined {
