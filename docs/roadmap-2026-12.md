@@ -11,23 +11,23 @@ Bing, Search Console, directories (you have full GBP access).
 
 | Keyword | Volume | KD |
 |---|---|---|
-| sofa cleaning sharjah | 480 | 12 |
 | carpet cleaning sharjah | 320 | 14 |
-| sofa cleaning ajman | 210 | 12 |
 | carpet cleaning ajman | 110 | 8 |
 | persian carpet cleaning dubai | 590 | 18 |
 | carpet cleaning dubai | 1,900 | 23 |
-| sofa cleaning dubai | 1,900 | 22 |
 | carpet cleaning abu dhabi | 590 | 19 |
 
-Sharjah and Ajman: low difficulty, and **sofa demand is bigger than carpet
-demand** there.
+Sharjah and Ajman: low difficulty. **This site is carpets and rugs only**
+(owner's rule, 1 Dec 2026): sofa demand — sofa cleaning sharjah 480,
+sofa cleaning ajman 210, sofa cleaning dubai 1,900 — is for
+sofashampooingdubai.com and its own Business Profile, not this site.
 
 ## Phase A — Foundations (this week)
 
 | # | Step | Who | Status |
 |---|---|---|---|
 | A1 | Persian carpet cleaning page | Me | done 30 Nov |
+| A1b | GBP: Sharjah/Ajman service areas, description, carpet products linking to this site | Me + you | done 30 Nov |
 | A2 | Google Business Profile: add "Carpet cleaning service" category, carpet/rug/sofa services, Sharjah & Ajman service areas, real job photos | You | |
 | A3 | Ask every carpet/sofa customer in Sharjah & Ajman for a Google review that names the service and the area | You / team | ongoing |
 | A4 | Search Console: check Manual actions, upload the disavow file, request indexing for new pages | You | |
@@ -39,11 +39,11 @@ demand** there.
 
 | # | Step | Who | Status |
 |---|---|---|---|
-| B1 | Expand `/locations/sharjah`: Semrush keywords, sofa section, more areas, FAQs | Me | |
-| B2 | Sharjah area pages, one by one: Al Nahda, Muwaileh, Al Majaz, Al Taawun / Al Khan | Me | |
-| B3 | Expand `/locations/ajman`: sofa section, areas, FAQs | Me | |
-| B4 | Ajman area pages: Al Nuaimiya, Al Rashidiya, Al Jurf | Me | |
-| B5 | Sofa cleaning for Sharjah & Ajman (without clashing with sofashampooingdubai.com) | Me (plan first) | |
+| B1 | Expand `/locations/sharjah`: Semrush keywords, rugs section, more areas, FAQs | Me | done 30 Nov |
+| B2 | Sharjah area pages: Al Nahda, Muwaileh, Al Taawun / Al Khan, Al Majaz | Me | done 30 Nov |
+| B3 | Expand `/locations/ajman`: stains section, areas, FAQs | Me | done 30 Nov |
+| B4 | Ajman area pages: Al Nuaimiya, Al Rashidiya (Al Jurf later) | Me | done 30 Nov |
+| B5 | Carpet-only site: sofa page 301 to sofashampooingdubai.com, sofa removed everywhere | Me | done 1 Dec |
 | B6 | Sharjah / Ajman directory listings with the same name, phone and category | You | |
 
 ## Phase C — Bigger terms
