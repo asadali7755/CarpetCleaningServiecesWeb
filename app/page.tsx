@@ -14,6 +14,11 @@ import { PHONE_DISPLAY, PHONE_TEL, waHref, SITE_URL, BRAND, EMAIL } from "@/comp
 import { SERVICES, mainServices } from "@/lib/servicesData";
 import { LOCATIONS, locationAnchor } from "@/lib/locationsData";
 
+// hreflang: the Arabic twin of the home page
+export const metadata = {
+  alternates: { canonical: SITE_URL, languages: { en: SITE_URL, ar: `${SITE_URL}/ar`, "x-default": SITE_URL } },
+};
+
 const PRICES: Record<string, string> = {
   "carpet-cleaning": "25/sq meter",
   "stain-removal": "100",

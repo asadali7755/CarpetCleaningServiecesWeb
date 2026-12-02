@@ -14,6 +14,7 @@ import QuoteCallSection from "@/components/QuoteCallSection";
 import RequestCall from "@/components/RequestCall";
 import { Icon } from "@/components/Icons";
 import { LOCATIONS, getLocation, locationAnchor } from "@/lib/locationsData";
+import { getArLocation } from "@/lib/arData";
 import { areasFor, areaPath } from "@/lib/areasData";
 import { mainServices } from "@/lib/servicesData";
 import { SITE_URL, BRAND, PHONE_DISPLAY, PHONE_TEL, EMAIL, waHref } from "@/components/constants";
@@ -33,7 +34,11 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title,
     description,
     keywords: `carpet cleaning ${l.name}, rug cleaning ${l.name}, carpet shampoo ${l.name}, persian carpet cleaning ${l.name}`,
-    alternates: { canonical: url },
+    alternates: {
+      canonical: url,
+      // Arabic twin page, when there is one (hreflang)
+      ...(getArLocation(l.slug) ? { languages: { en: url, ar: `${SITE_URL}/ar/locations/${l.slug}`, "x-default": url } } : {}),
+    },
     openGraph: { title, description, url, images: [{ url: l.image, width: 1200, height: 630, alt: `Carpet cleaning ${l.name}` }] },
   };
 }

@@ -9,6 +9,7 @@ import { SERVICES } from "@/lib/servicesData";
 import { LOCATIONS } from "@/lib/locationsData";
 import { AREAS, areaPath } from "@/lib/areasData";
 import { GUIDES } from "@/lib/guidesData";
+import { AR_LOCATIONS } from "@/lib/arData";
 import { POSTS } from "@/lib/blogData";
 
 export const dynamic = "force-static";
@@ -42,6 +43,10 @@ export function GET() {
     "## Service areas",
     ...LOCATIONS.map((l) => `- [${l.h1}](${u(`/locations/${l.slug}`)}): ${l.metaDesc}`),
     ...AREAS.map((a) => `- [${a.h1}](${u(areaPath(a))}): ${a.metaDesc}`),
+    "",
+    "## Arabic pages (العربية)",
+    `- [شركة تنظيف سجاد في الإمارات](${u("/ar")})`,
+    ...AR_LOCATIONS.map((l) => `- [تنظيف سجاد في ${l.name}](${u(`/ar/locations/${l.slug}`)})`),
     "",
     "## Guides",
     `- [Carpet cleaning guide UAE — FAQ](${u("/guides")}): answers about the service, process, coverage, booking and safety`,

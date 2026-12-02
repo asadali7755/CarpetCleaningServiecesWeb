@@ -3,6 +3,7 @@ import { SITE_URL } from "@/components/constants";
 import { SERVICES } from "@/lib/servicesData";
 import { LOCATIONS } from "@/lib/locationsData";
 import { AREAS, areaPath } from "@/lib/areasData";
+import { AR_LOCATIONS } from "@/lib/arData";
 import { GUIDES } from "@/lib/guidesData";
 import { POSTS } from "@/lib/blogData";
 
@@ -62,6 +63,17 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.7,
   }));
+  // Arabic pages, each paired with its English page (hreflang)
+  const arPages = [
+    { url: `${SITE_URL}/ar`, en: SITE_URL, date: "2026-12-02" },
+    ...AR_LOCATIONS.map((l) => ({ url: `${SITE_URL}/ar/locations/${l.slug}`, en: `${SITE_URL}/locations/${l.slug}`, date: l.updated })),
+  ].map((p) => ({
+    url: p.url,
+    lastModified: d(p.date),
+    changeFrequency: "monthly" as const,
+    priority: 0.7,
+    alternates: { languages: { ar: p.url, en: p.en } },
+  }));
   const guides = GUIDES.map((g) => ({
     url: `${SITE_URL}/guides/${g.slug}`,
     lastModified: d(UPDATED.guides),
@@ -75,5 +87,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.5,
   }));
-  return [...pages, ...services, ...locations, ...areas, ...guides, ...blog];
+  return [...pages, ...services, ...locations, ...areas, ...arPages, ...guides, ...blog];
 }

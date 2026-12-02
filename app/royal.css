@@ -552,3 +552,9 @@ button, input, select, textarea, .cc-gbp-btn,
 
 /* Footer note link to the parent business */
 .ft-bottom a { color: var(--royal); text-decoration: underline; text-decoration-color: var(--gold); text-underline-offset: 2px; }
+
+/* Arabic pages: RTL text in Cairo, no letter-spacing */
+.ar-rtl, .ar-rtl * { font-family: var(--font-ar), "Segoe UI", Tahoma, sans-serif !important; letter-spacing: 0 !important; }
+.ar-rtl .ph-title, .ar-rtl .rh-h2 { line-height: 1.35; }
+.ar-rtl .ar-first::first-letter { float: none; font-size: inherit; padding: 0; }
+.ar-rtl .rh-eyebrow { text-transform: none; }
