@@ -61,7 +61,7 @@ sofashampooingdubai.com and its own Business Profile, not this site.
 |---|---|---|
 | D1 | Marketplaces AI cites: ServiceMarket, Urban Company / Justlife, HandyUAE | You / boss |
 | D2 | Get named in "best carpet cleaning in Sharjah / Dubai" articles | You |
-| D3 | "Quick answer" paragraph at the top of service and area pages | Me |
+| D3 | "Quick answer" box at the top of service, emirate and area pages; guide "how to choose a carpet cleaning company" | Me — done 4 Dec |
 
 ## Every month
 
