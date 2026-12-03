@@ -12,6 +12,7 @@ import PageHero from "@/components/PageHero";
 import AutoVideo from "@/components/AutoVideo";
 import BeforeAfter from "@/components/BeforeAfter";
 import ProcessSteps from "@/components/ProcessSteps";
+import QuickAnswer from "@/components/QuickAnswer";
 import CtaBand from "@/components/CtaBand";
 import RequestCall from "@/components/RequestCall";
 import { Icon } from "@/components/Icons";
@@ -151,6 +152,8 @@ export default async function AreaPage({ params }: { params: Params }) {
             )
           }
         />
+
+        <QuickAnswer id={`area:${a.parent}/${a.slug}`} />
 
         <section className="hl">
           <div className="rh-wrap">

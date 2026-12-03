@@ -398,3 +398,11 @@
   background: linear-gradient(110deg, var(--royal) 20%, #9A7A17 80%); -webkit-background-clip: text; background-clip: text; color: transparent;
   animation: rhFloat 5s ease-in-out infinite;
 }
+
+/* Quick answer box under the hero */
+.qa { padding: 6px 0 4px; }
+.qa-box { position: relative; padding: 20px 24px 20px 28px; border-radius: 22px; background: linear-gradient(160deg, #fff, #FFF8EA); border: 1px solid var(--border); box-shadow: 0 14px 34px rgba(20, 35, 79, 0.07); }
+.qa-box::before { content: ""; position: absolute; left: 0; top: 18px; bottom: 18px; width: 5px; border-radius: 0 6px 6px 0; background: linear-gradient(var(--gold), var(--gold-2)); }
+.qa-label { display: inline-block; font-size: 12px; font-weight: 800; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gold-2); margin-bottom: 6px; }
+.qa-box p { font-size: 16.5px; line-height: 1.75; color: var(--royal-ink); }
+@media (max-width: 720px) { .qa-box { padding: 18px 18px 18px 22px; } .qa-box p { font-size: 15.5px; } }

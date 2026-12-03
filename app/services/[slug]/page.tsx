@@ -11,6 +11,7 @@ import PageHero from "@/components/PageHero";
 import AutoVideo from "@/components/AutoVideo";
 import BeforeAfter from "@/components/BeforeAfter";
 import ProcessSteps from "@/components/ProcessSteps";
+import QuickAnswer from "@/components/QuickAnswer";
 import CtaBand from "@/components/CtaBand";
 import RequestCall from "@/components/RequestCall";
 import { Icon } from "@/components/Icons";
@@ -121,6 +122,8 @@ export default async function ServicePage({ params }: { params: Promise<{ slug: 
           chips={["Trained & background-checked", "At your home or office", "Same-day slots"]}
           media={heroMedia}
         />
+
+        <QuickAnswer id={`service:${s.slug}`} />
 
         {/* Highlights — glass cards that flip in one by one */}
         <section className="hl">

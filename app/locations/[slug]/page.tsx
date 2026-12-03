@@ -10,6 +10,7 @@ import RevealInit from "@/components/RevealInit";
 import PageHero from "@/components/PageHero";
 import PhotoStrip from "@/components/PhotoStrip";
 import ProcessSteps from "@/components/ProcessSteps";
+import QuickAnswer from "@/components/QuickAnswer";
 import QuoteCallSection from "@/components/QuoteCallSection";
 import RequestCall from "@/components/RequestCall";
 import { Icon } from "@/components/Icons";
@@ -116,6 +117,8 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
             </div>
           }
         />
+
+        <QuickAnswer id={`location:${l.slug}`} />
 
         {/* Magazine-style text */}
         <section className="rh-sec">

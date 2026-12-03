@@ -101,7 +101,7 @@ export const AREAS: Area[] = [
       { q: "Can I book carpet cleaning in Mussafah for the same day?", a: "Same-day slots are often available. Message us on WhatsApp with your location in Mussafah and a photo of the carpet, and we tell you the first free time." },
       { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "dubai-marina",
@@ -164,7 +164,7 @@ export const AREAS: Area[] = [
       { q: "Can I book carpet cleaning in Dubai Marina for the same day?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo of the carpet, and we tell you the first free time." },
       { q: "Can you clean a viscose rug?", a: "Yes, with care. Viscose (art silk) rugs lose their shine and can turn brown if they get too wet, so we check the fibre first and use a gentle method that suits the rug." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "al-nahda",
@@ -221,7 +221,7 @@ export const AREAS: Area[] = [
       { q: "Do you also cover Al Nahda in Dubai?", a: "Yes. We clean in both Al Nahda Sharjah and Al Nahda Dubai, as well as nearby Al Qusais, Al Taawun and Al Khan." },
       { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "muwaileh",
@@ -276,7 +276,7 @@ export const AREAS: Area[] = [
       { q: "Can I book for the same day in Muwaileh?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
       { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "al-nuaimiya",
@@ -333,7 +333,7 @@ export const AREAS: Area[] = [
       { q: "Can I book for the same day in Al Nuaimiya?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
       { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "al-rashidiya",
@@ -389,7 +389,7 @@ export const AREAS: Area[] = [
       { q: "Can I book for the same day in Al Rashidiya?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
       { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "al-taawun",
@@ -444,7 +444,7 @@ export const AREAS: Area[] = [
       { q: "My carpet smells damp — can you fix it?", a: "Usually, yes. We deep clean and extract the carpet and add odour treatment where the smell comes from moisture, food or pets. Send a photo and tell us about the smell on WhatsApp." },
       { q: "Can I book for the same day in Al Taawun or Al Khan?", a: "Same-day slots are often available. Message us on WhatsApp with your building name and a photo, and we tell you the first free time." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "al-majaz",
@@ -499,7 +499,7 @@ export const AREAS: Area[] = [
       { q: "How much does carpet cleaning cost in Al Majaz?", a: "It depends on the size of the carpet, its fibre and how dirty or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
       { q: "Can I book for the same day in Al Majaz?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "khalifa-city",
@@ -555,7 +555,7 @@ export const AREAS: Area[] = [
       { q: "How much does carpet cleaning cost in Khalifa City?", a: "It depends on how many rooms and rugs there are, the fibre and how dirty they are. Send photos on WhatsApp and we reply with a free quote." },
       { q: "Do you also cover Shakhbout City and MBZ City?", a: "Yes. We clean carpets in Shakhbout City (Khalifa City B), Mohamed Bin Zayed City, Al Raha Gardens, Al Reef and the rest of Abu Dhabi." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "al-qusais",
@@ -610,7 +610,7 @@ export const AREAS: Area[] = [
       { q: "Do you clean rugs in Al Qusais villas?", a: "Yes. Wool, viscose, machine-made and handmade Persian rugs are cleaned at your villa with a method that suits each one." },
       { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "bur-dubai",
@@ -666,7 +666,7 @@ export const AREAS: Area[] = [
       { q: "My building has no big lift — can you still come?", a: "Usually yes. Our machines are portable. Tell us the building and floor when you book and we plan the visit." },
       { q: "Can I book for the same day in Bur Dubai?", a: "Same-day slots are often available. Message us on WhatsApp with your area and a photo, and we tell you the first free time." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
   {
     slug: "downtown-dubai",
@@ -720,7 +720,7 @@ export const AREAS: Area[] = [
       { q: "Can your team get into my tower?", a: "Tell us the building name and any rules for contractors, such as the service lift, parking or an access permit. We plan the visit around them; our machines are portable." },
       { q: "How much does carpet cleaning cost in Downtown Dubai?", a: "It depends on the size of the carpet or rug, its fibre and how dirty it is. Send a photo on WhatsApp and we reply with a free quote." },
     ],
-    updated: "2026-12-01",
+    updated: "2026-12-04",
   },
 ];
 

@@ -10,6 +10,32 @@ export interface Guide {
 
 export const GUIDES: Guide[] = [
   {
+    slug: "how-to-choose-carpet-cleaning-company-dubai",
+    title: "How to Choose a Carpet Cleaning Company in Dubai: 9 Questions to Ask",
+    h1: "How to Choose a Carpet Cleaning Company in Dubai and the UAE",
+    description: "Nine questions to ask before you book a carpet cleaner in Dubai, Sharjah or Ajman: where the work is done, how rugs are tested, what you get in the quote.",
+    kw: ["how to choose carpet cleaning company Dubai", "best carpet cleaner Dubai", "carpet cleaning questions to ask", "carpet cleaning company UAE"],
+    body: [
+      "Quick answer: choose a carpet cleaner that comes to your home, tells you how it will clean your type of carpet or rug, tests colours on rugs before wetting them, and gives you a quote based on photos before booking. The nine questions below help you tell a careful company from a rushed one, whoever you book with.",
+      "1. Where is the carpet cleaned? Fitted carpet is cleaned in place, so the company must bring its machines to you. Loose rugs can be cleaned at your home or taken away; if they are taken away, ask where, for how long and how they are returned. If you prefer your rugs not to leave your home, say so when you ask for the quote.",
+      "2. What method will be used on my carpet? A good answer names the steps: vacuum out the sand, treat stains, shampoo, then rinse and extract the dirty water. If the answer is only \"deep cleaning\", ask what that means. Vacuuming and spraying a product is not the same as rinsing the dirt out of the pile.",
+      "3. Do you test colours on rugs? Handmade and Persian rugs, and many wool rugs, are coloured with dyes that can run when wet. A careful cleaner tests a hidden corner first and changes the method if a colour moves. Ask this question for any rug that matters to you.",
+      "4. Is the method right for my fibre? Wool, nylon, polyester, viscose and silk each need different handling. Viscose, often sold as art silk, loses its shine and can turn brown if it gets too wet, so it needs very little water. A company that uses the same method for every rug is a warning sign.",
+      "5. What products do you use, and are they safe for children and pets? Ask for a straight answer. Whatever the product, let the carpet dry fully before children and pets use the room again.",
+      "6. Who comes to my home? Ask whether the cleaners are trained and whether they have been background-checked. You are letting people into your home or office, so this is a fair question.",
+      "7. What do I get in the quote? Ask what is included (which rooms, rugs, stairs, stain treatment), and whether the quote is based on photos and size. Send photos of each room and the stains so the quote matches the job. Be wary of a price quoted without any information about the carpet.",
+      "8. How soon can you come, and how long will it take? Same-day slots are sometimes available, but a large villa may need a day or two of notice. Ask how long the visit will take, and how long the carpet needs to dry; drying depends on the carpet and on the AC and airflow in the room.",
+      "9. Do you cover my area, and have you cleaned a carpet like mine? A company that works in your area every week plans the visit better, including parking and building access in towers. Ask to see photos or videos of real jobs, not stock images.",
+      "How Al Haya answers these: the team comes to your home or office and cleans on site, carpets are vacuumed, stain-treated, shampooed and extracted, rugs are checked for fibre and colour first, products are eco-friendly and safe for children and pets, and the cleaners are trained and background-checked. Send a photo and the rough size on WhatsApp for a free quote, in Dubai, Sharjah, Ajman, Abu Dhabi or anywhere in the UAE.",
+    ],
+    faqs: [
+      { q: "How do I choose a carpet cleaning company in Dubai?", a: "Ask nine things: where the cleaning is done, which method is used, whether colours are tested on rugs, whether the method suits your fibre, which products are used, who the cleaners are, what the quote includes, how soon they can come, and whether they cover your area. A good company answers each clearly." },
+      { q: "Should carpets be cleaned at home or taken away?", a: "Fitted carpet is always cleaned in place. Loose rugs can be cleaned at home or taken away; if you would rather they stayed, ask for on-site cleaning when you request the quote." },
+      { q: "Why do rugs need a colour test?", a: "Many handmade and wool rugs are coloured with dyes that run when wet and can stain the pale parts of the rug. Testing a hidden corner first shows whether a gentler method is needed." },
+      { q: "What should a carpet cleaning quote include?", a: "It should say which rooms, rugs and stairs are covered and whether stain treatment is included. The quote is easiest to get right from photos of each carpet and its rough size." },
+    ],
+  },
+  {
     slug: "how-often-clean-carpet-uae",
     title: "How Often to Clean Carpets in the UAE — and Care Tips",
     h1: "How Often Should You Get Your Carpets Professionally Cleaned in the UAE?",
