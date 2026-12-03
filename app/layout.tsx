@@ -4,7 +4,9 @@ import "./globals.css";
 import "./components.css";
 import "./royal.css";
 import "./pages.css";
-import { Analytics } from "@vercel/analytics/next";
+import Script from "next/script";
+import ContactClickTracker from "@/components/ContactClickTracker";
+import WhatsAppLeadGate from "@/components/WhatsAppLeadGate";
 import { ClientProviders } from "@/components/ClientProviders";
 import {
   BRAND,
@@ -14,6 +16,7 @@ import {
   EMIRATE_NAMES,
   FACEBOOK_URL,
   LINKEDIN_URL,
+  GA_ID,
 } from "@/components/constants";
 
 const playfair = Playfair_Display({
@@ -141,7 +144,14 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <ClientProviders>
           {children}
         </ClientProviders>
-        <Analytics />
+        <ContactClickTracker />
+        <WhatsAppLeadGate />
+        {GA_ID && (
+          <>
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+            <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');`}</Script>
+          </>
+        )}
       </body>
     </html>
   );

@@ -8,6 +8,8 @@ export const WHATSAPP = "971551275545";
 export const WHATSAPP_MSG =
   "Hello, I need carpet cleaning services in Dubai.";
 
+// GA4 measurement ID (G-XXXXXXXXXX). Leave empty until a GA4 property exists.
+export const GA_ID = "";
 export const HOURS = "Daily 8:00 AM – 10:00 PM";
 
 export const FACEBOOK_URL = "https://www.facebook.com/profile.php?id=61580891195349";
