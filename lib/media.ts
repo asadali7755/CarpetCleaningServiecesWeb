@@ -14,6 +14,8 @@ export const CLIPS: Record<string, Clip> = {
   rugRoom: { src: "/media/living-room-rug-shampoo-uae.mp4", poster: "/media/living-room-rug-shampoo-uae-poster.webp", label: "Shampooing a large living-room rug", tag: "Rug shampoo" },
   rugWide: { src: "/media/rug-shampoo-wide-room-uae.mp4", poster: "/media/rug-shampoo-wide-room-uae-poster.webp", label: "Rotary shampoo on a big rug in a villa living room", tag: "Rug shampoo" },
   stairs: { src: "/media/stair-landing-carpet-shampoo-uae.mp4", poster: "/media/stair-landing-carpet-shampoo-uae-poster.webp", label: "Shampooing the carpet on a stair landing", tag: "Carpet shampoo" },
+  rugLounge: { src: "/media/rug-shampoo-villa-lounge-uae.mp4", poster: "/media/rug-shampoo-villa-lounge-uae-poster.webp", label: "Rotary shampoo on a rug in a villa lounge", tag: "Rug shampoo" },
+  stairClose: { src: "/media/stair-carpet-scrub-closeup-uae.mp4", poster: "/media/stair-carpet-scrub-closeup-uae-poster.webp", label: "Close-up rotary scrub on a fitted carpet", tag: "Carpet shampoo" },
   greyRotary: { src: "/media/grey-carpet-rotary-scrub-uae.mp4", poster: "/media/grey-carpet-rotary-scrub-uae-poster.webp", label: "Rotary scrub on a grey fitted carpet", tag: "Carpet shampoo" },
 };
 

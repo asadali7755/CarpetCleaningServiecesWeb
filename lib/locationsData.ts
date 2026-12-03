@@ -41,6 +41,8 @@ export const LOCATIONS: Location[] = [
       { before: "Near the Sharjah border? See", label: "carpet cleaning in Al Qusais", href: "/locations/dubai/al-qusais" },
       { before: "In Karama or Mankhool? See", label: "carpet cleaning in Bur Dubai", href: "/locations/dubai/bur-dubai" },
       { before: "In a Downtown tower? See", label: "carpet cleaning in Downtown Dubai", href: "/locations/dubai/downtown-dubai" },
+      { before: "Villa near Mall of the Emirates? See", label: "carpet cleaning in Al Barsha", href: "/locations/dubai/al-barsha" },
+      { before: "Family villa in Mirdif? See", label: "carpet cleaning in Mirdif", href: "/locations/dubai/mirdif" },
     ],
     intro: "Our trained, background-checked team cleans carpets and rugs at homes, villas and offices in every part of Dubai, from Marina and JLT towers to Jumeirah villas, Business Bay offices and Deira apartments. Here is what each area usually needs.",
     body: [
@@ -104,6 +106,7 @@ export const LOCATIONS: Location[] = [
       { before: "For coffee, karak and pet stains, see", label: "carpet stain removal", href: "/services/stain-removal" },
       { before: "In Al Nuaimiya? See", label: "carpet cleaning in Al Nuaimiya", href: "/locations/ajman/al-nuaimiya" },
       { before: "Near the Corniche? See", label: "carpet cleaning in Al Rashidiya", href: "/locations/ajman/al-rashidiya" },
+      { before: "Near City Centre? See", label: "carpet cleaning in Al Jurf", href: "/locations/ajman/al-jurf" },
     ],
     intro: "Carpet cleaning service at home in Ajman — fitted carpets, rugs, Persian and majlis carpets. Our trained, background-checked team comes to apartments in Al Nuaimiya, Al Rashidiya and the Corniche towers, and to villas in Al Rawda, Al Yasmeen, Al Helio and Al Mowaihat, with eco-friendly products that are safe for children and pets. Same-day slots are often available.",
     body: [

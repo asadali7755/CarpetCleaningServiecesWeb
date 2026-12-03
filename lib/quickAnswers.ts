@@ -63,6 +63,12 @@ export const QUICK: Record<string, string> = {
     `Al Haya cleans carpets, rugs and majlis carpets in Al Majaz, Sharjah, around Khalid Lagoon and towards Al Qasimia, at your home. ${END}`,
   "area:ajman/al-nuaimiya":
     `Al Haya cleans fitted carpets and rugs in Al Nuaimiya, Ajman — the Nuaimiya Towers and family buildings near the Sharjah border — at your home. ${END}`,
+  "area:ajman/al-jurf":
+    `Al Haya cleans carpets and rugs in Al Jurf, Ajman — flats, townhouses, villas and offices near Ajman City Centre — at your place. ${END}`,
+  "area:dubai/al-barsha":
+    `Al Haya cleans villa carpets, stairs, large rugs and Persian rugs in Al Barsha 1, 2 and 3, Al Barsha South and Barsha Heights flats — every room in one visit. ${END}`,
+  "area:dubai/mirdif":
+    `Al Haya cleans fitted carpets, majlis carpets and large rugs in Mirdif, Uptown Mirdif and Al Mizhar villas — every room in one visit, at your home. ${END}`,
   "area:ajman/al-rashidiya":
     `Al Haya cleans carpets and rugs in Al Rashidiya, Ajman — the Rashidiya Towers and flats near the Corniche — including damp-smell treatment. ${END}`,
 };

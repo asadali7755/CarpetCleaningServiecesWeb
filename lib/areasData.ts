@@ -29,7 +29,7 @@ export interface Area {
   sections: AreaSection[];
   // Hero media: a real job clip (keys of CLIPS in lib/media.ts). Give each
   // area page its own clip, or set heroPair to show a real before/after.
-  clip: "rug" | "fitted" | "office" | "hallway" | "rugClose" | "rugRoom" | "rugWide" | "stairs" | "greyRotary";
+  clip: "rug" | "fitted" | "office" | "hallway" | "rugClose" | "rugRoom" | "rugWide" | "stairs" | "greyRotary" | "rugLounge" | "stairClose";
   heroPair?: "extraction" | "shampoo" | "spot" | "deep";
   pairs: ("extraction" | "shampoo" | "spot" | "deep")[];
   nearby: string[];
@@ -719,6 +719,170 @@ export const AREAS: Area[] = [
       { q: "Do you clean office carpets in Business Bay?", a: "Yes. We clean office carpet tiles and agree the visit time with you so the work fits around your working day." },
       { q: "Can your team get into my tower?", a: "Tell us the building name and any rules for contractors, such as the service lift, parking or an access permit. We plan the visit around them; our machines are portable." },
       { q: "How much does carpet cleaning cost in Downtown Dubai?", a: "It depends on the size of the carpet or rug, its fibre and how dirty it is. Send a photo on WhatsApp and we reply with a free quote." },
+    ],
+    updated: "2026-12-04",
+  },
+  {
+    slug: "al-jurf",
+    parent: "ajman",
+    name: "Al Jurf",
+    altNames: ["Al Jurf 1", "Al Jurf 2", "Al Jurf 3", "Al Jurf Industrial"],
+    title: "Carpet Cleaning Al Jurf Ajman | Flats, Villas & Offices",
+    metaDesc: "Carpet and rug cleaning in Al Jurf, Ajman: apartments, townhouses, villas and offices near Ajman City Centre, cleaned at your place. Free WhatsApp quote.",
+    h1: "Carpet Cleaning in Al Jurf, Ajman",
+    intro: "Carpet and rug cleaning in Al Jurf, Ajman — apartment buildings, townhouses and villas near Ajman City Centre, plus offices and staff accommodation in the commercial blocks. Our trained, background-checked team comes to you and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Flats & townhouses", "Villas", "Offices", "Same-day slots"],
+    seeAlso: [
+      { before: "For offices and shops, see", label: "Office carpet cleaning", href: "/services/commercial-carpet-cleaning" },
+    ],
+    highlights: [
+      { t: "We come to you", d: "Flats, townhouses, villas and offices across Al Jurf — the carpet is cleaned where it lies." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home or office." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send a photo and the rough size. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Al Jurf homes",
+        fig: "strip",
+        paras: [
+          "Al Jurf mixes apartment buildings, townhouses and villas, close to Ajman City Centre and the main roads towards Sharjah and Umm Al Quwain. That means more space than a tower flat: carpet in the bedrooms, a big rug in the lounge and often a carpeted majlis.",
+          "Open plots and road works nearby send fine sand in through doors and on shoes, and with the AC running most of the year it settles deep in the pile. We vacuum out the loose sand first, [treat stains and spots](/services/stain-removal), then deep shampoo and rinse every carpet with our extraction machine so the dirt comes out with the water.",
+        ],
+      },
+      {
+        h2: "Rugs and majlis carpets",
+        fig: "rug",
+        paras: [
+          "Rugs are vacuumed on both sides to get the sand out of the base, then cleaned with a method that suits the fibre — wool, viscose, machine-made or handmade Persian ([rug cleaning](/services/rug-cleaning), [Persian carpet cleaning](/services/persian-rug-cleaning-dubai)). Handmade rugs get a dye test and a gentle low-moisture wash.",
+        ],
+      },
+      {
+        h2: "Offices and staff accommodation",
+        paras: [
+          "Al Jurf also has commercial blocks with offices, shops and staff housing, where carpet is used all day. We agree the visit time with you so the cleaning fits around your working day, and clean room by room in shared accommodation. See [office carpet cleaning](/services/commercial-carpet-cleaning).",
+        ],
+      },
+    ],
+    clip: "stairClose",
+    pairs: ["extraction", "shampoo", "deep"],
+    nearby: ["Al Hamidiya", "Al Nuaimiya", "Al Rashidiya", "Al Rawda", "Emirates City", "Ajman City Centre area"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Jurf, Ajman?", a: "Yes. We clean fitted carpets, rugs and majlis carpets in flats, townhouses, villas and offices across Al Jurf. Our team comes to you and cleans on site." },
+      { q: "How much does carpet cleaning cost in Al Jurf?", a: "It depends on the size of the carpet, its fibre and how dirty it is. Send a photo and the rough size on WhatsApp and we reply with a free quote." },
+      { q: "Can you clean office carpets in Al Jurf?", a: "Yes. We clean office carpets and agree the visit time with you so the work fits around your working day." },
+      { q: "Can I book for the same day?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
+    ],
+    updated: "2026-12-04",
+  },
+  {
+    slug: "al-barsha",
+    parent: "dubai",
+    name: "Al Barsha",
+    altNames: ["Barsha Heights", "Al Barsha South", "Al Barsha 1", "Al Barsha 2", "Al Barsha 3"],
+    title: "Carpet Cleaning Al Barsha Dubai | Villas, Flats & Rugs",
+    metaDesc: "Carpet and rug cleaning in Al Barsha, Dubai: villas, Barsha Heights flats and Al Barsha South homes near Mall of the Emirates. Free WhatsApp quote.",
+    h1: "Carpet Cleaning in Al Barsha, Dubai",
+    intro: "Carpet and rug cleaning in Al Barsha, Dubai — the villas of Al Barsha 1, 2 and 3, the family flats of Barsha Heights and the homes of Al Barsha South, around Mall of the Emirates. Our trained, background-checked team comes to you and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Villas", "Barsha Heights flats", "Large rugs", "Same-day slots"],
+    seeAlso: [
+      { before: "Want your carpets washed at home? See", label: "Carpet washing in Dubai", href: "/services/carpet-cleaning" },
+    ],
+    highlights: [
+      { t: "We come to you", d: "Villas, townhouses and flats across Al Barsha — every room in one visit." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send photos of each room. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Villa carpets in Al Barsha 1, 2 and 3",
+        fig: "strip",
+        paras: [
+          "Al Barsha is one of Dubai's established villa areas, with family homes on quiet streets close to Mall of the Emirates and Sheikh Zayed Road. Villas here have far more carpet than a flat: fitted carpet in the bedrooms and on the stairs, a large rug in the living room and often a carpeted majlis.",
+          "Children, guests and pets mean stains and packed-down walkways. We vacuum out the sand first, [treat stains and spots](/services/stain-removal), then deep shampoo each carpet and rinse it with our extraction machine so the dirt comes out with the water. Stairs and landings are done by hand, and every room can be done in one visit.",
+        ],
+      },
+      {
+        h2: "Barsha Heights and Al Barsha South flats",
+        paras: [
+          "Barsha Heights towers and the newer buildings of Al Barsha South have compact flats where the same carpet is used every day. Cooking smells and humid air stay in the pile with the windows closed; where a carpet still smells after cleaning, we add [odour treatment](/services/odor-removal) to deal with the source.",
+          "Tell us the building name when you book, and anything the management asks of contractors, such as which lift to use or where to park. Our machines are portable and go up in the lift.",
+        ],
+      },
+      {
+        h2: "Large rugs and Persian carpets",
+        fig: "rug",
+        paras: [
+          "Many Barsha villas have big wool or handmade rugs. We vacuum both sides so the sand at the base is out, then clean each rug with a method that suits its fibre. Handmade Persian rugs get a dye test on a hidden corner and a gentle low-moisture wash ([Persian carpet cleaning](/services/persian-rug-cleaning-dubai)); viscose rugs, which brown if they get too wet, are cleaned with very little water.",
+        ],
+      },
+    ],
+    clip: "rugLounge",
+    pairs: ["spot", "shampoo", "extraction"],
+    nearby: ["Al Sufouh", "Umm Suqeim", "Dubai Internet City", "Al Quoz", "Jumeirah", "Dubai Marina"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Al Barsha, Dubai?", a: "Yes. We clean fitted carpets, stairs, large rugs, Persian rugs and majlis carpets in villas, townhouses and flats across Al Barsha 1, 2 and 3, Al Barsha South and Barsha Heights." },
+      { q: "Can you clean all the carpets in a villa in one visit?", a: "Yes. Send photos of each room on WhatsApp and we quote for the whole villa, then clean every room, the stairs and the rugs in the same visit." },
+      { q: "How much does carpet cleaning cost in Al Barsha?", a: "It depends on how many rooms and rugs there are, the fibre and how dirty they are. Send photos on WhatsApp and we reply with a free quote." },
+      { q: "Can your team get into my Barsha Heights building?", a: "Tell us the building name and any rules for contractors when you book. We plan the visit around them; our machines are portable." },
+      { q: "Can I book for the same day in Al Barsha?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
+    ],
+    updated: "2026-12-04",
+  },
+  {
+    slug: "mirdif",
+    parent: "dubai",
+    name: "Mirdif",
+    altNames: ["Uptown Mirdif", "Mirdif Hills", "Al Mizhar"],
+    title: "Carpet Cleaning Mirdif Dubai | Villas, Majlis & Rugs",
+    metaDesc: "Carpet and rug cleaning in Mirdif, Dubai: family villas, majlis carpets and big rugs in Mirdif, Uptown Mirdif and Al Mizhar, at your home. Free quote.",
+    h1: "Carpet Cleaning in Mirdif, Dubai",
+    intro: "Carpet and rug cleaning in Mirdif, Dubai — the family villas of Mirdif, Uptown Mirdif and Al Mizhar, with big living-room rugs, carpeted majlis rooms and fitted carpet in the bedrooms. Our trained, background-checked team comes to your villa and cleans on site with eco-friendly products that are safe for children and pets.",
+    chips: ["Family villas", "Majlis carpets", "Large rugs", "Same-day slots"],
+    seeAlso: [
+      { before: "For Persian and handmade rugs, see", label: "Persian carpet cleaning", href: "/services/persian-rug-cleaning-dubai" },
+    ],
+    highlights: [
+      { t: "We come to your villa", d: "Every room in one visit — the carpets are cleaned where they lie." },
+      { t: "Trained, checked team", d: "Every cleaner is trained and background-checked before they enter your home." },
+      { t: "Safe for kids & pets", d: "Eco-friendly cleaning products that are safe for children and pets." },
+      { t: "Free quote on WhatsApp", d: "Send photos of each room. Same-day slots are often available." },
+    ],
+    sections: [
+      {
+        h2: "Carpet cleaning in Mirdif villas",
+        fig: "strip",
+        paras: [
+          "Mirdif is a family area of villas and townhouses east of Dubai International Airport, where many homes have three or four bedrooms, a lounge and a majlis. The result is a lot of carpet used by children, relatives and guests all week.",
+          "Fine sand and dust from the nearby open land and roads settle deep in the pile and the walkways go grey. We vacuum out the sand, [treat stains and spots](/services/stain-removal), then deep shampoo each carpet and extract the dirty water so it comes out clean down to the base. Stairs and landings are done by hand.",
+        ],
+      },
+      {
+        h2: "Majlis carpets and large rugs",
+        fig: "rug",
+        paras: [
+          "The majlis carpet sees guests, coffee and food, and living-room rugs are large and heavy. Rugs are vacuumed on both sides, then cleaned with a method that suits the fibre — wool, viscose, machine-made or handmade Persian. Handmade rugs get a dye test and a gentle low-moisture wash; see [rug cleaning](/services/rug-cleaning).",
+        ],
+      },
+      {
+        h2: "Children, pets and Ramadan",
+        paras: [
+          "Children's drinks and pet accidents leave stains that come back as dark patches if they are not treated at the source; we treat each stain with a product that suits it and add [odour treatment](/services/odor-removal) where a smell has soaked into the backing. Many Mirdif families book a whole-home carpet clean before Ramadan or before guests arrive — send photos of each room on WhatsApp for one quote.",
+        ],
+      },
+    ],
+    clip: "fitted",
+    heroPair: "spot",
+    pairs: ["deep", "shampoo", "extraction"],
+    nearby: ["Uptown Mirdif", "Mirdif Hills", "Al Mizhar", "Al Warqa", "Al Qusais", "Muhaisnah"],
+    faqs: [
+      { q: "Do you offer carpet cleaning in Mirdif, Dubai?", a: "Yes. We clean fitted carpets, stairs, large rugs, Persian rugs and majlis carpets in villas and townhouses across Mirdif, Uptown Mirdif and Al Mizhar. Our team comes to your villa and cleans on site." },
+      { q: "Can you clean all the carpets in my villa in one visit?", a: "Yes. Send photos of each room on WhatsApp and we quote for the whole villa, then clean every room, the stairs and the rugs in the same visit." },
+      { q: "How much does carpet cleaning cost in Mirdif?", a: "It depends on how many rooms and rugs there are, the fibre and how dirty they are. Send photos on WhatsApp and we reply with a free quote." },
+      { q: "Can I book for the same day in Mirdif?", a: "Same-day slots are often available. Message us on WhatsApp with your location and a photo, and we tell you the first free time." },
+      { q: "Are your cleaning products safe for children and pets?", a: "Yes. We use eco-friendly cleaning products that are safe for children and pets." },
     ],
     updated: "2026-12-04",
   },
