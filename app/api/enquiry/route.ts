@@ -1,5 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server';
 import { Resend } from 'resend';
+import { spamReasons, looksLikeSpam } from '../../../lib/spamCheck';
 
 // Same Resend account, sender domain and lead inbox as marblepro.ae and
 // servedubai.ae. Set ENQUIRY_FROM / ENQUIRY_TO on Hostinger to change them
@@ -74,6 +75,10 @@ export async function POST(req: NextRequest) {
     return NextResponse.json({ ok: false, error: 'invalid_phone' }, { status: 400 });
   }
 
+  // Flag, never drop: a flagged lead is still emailed with [SPAM?] in front.
+  const reasons = spamReasons(phone, `${name} ${work}`);
+  const spam = looksLikeSpam(reasons);
+
   const e = {
     type: escapeHtml(type),
     phone: escapeHtml(phone),
@@ -91,12 +96,13 @@ export async function POST(req: NextRequest) {
     const { error } = await resend.emails.send({
       from: LEADS_FROM,
       to: LEADS_TO,
-      subject: `[CarpetCleaningDubai] New ${type.replace(/[\r\n]/g, ' ')}`,
+      subject: `${spam ? '[SPAM?] ' : ''}[CarpetCleaningDubai] New ${type.replace(/[\r\n]/g, ' ')}`,
       html: `
         <div style="font-family:sans-serif;max-width:520px;margin:0 auto;padding:32px;background:#ecfdf5;border-radius:12px;border-top:4px solid #059669;">
           <div style="margin:0 0 8px;font-size:11px;text-transform:uppercase;letter-spacing:0.1em;color:#059669;font-weight:700;">carpetcleaningdubai.com</div>
           <h2 style="margin:0 0 24px;font-size:22px;color:#064e3b;">New ${e.type}</h2>
           <table style="width:100%;border-collapse:collapse;">
+            ${spam ? row('Spam check', escapeHtml('Looks like spam: ' + reasons.join(', ')), true) : ''}
             ${row('Name', e.name, true)}
             ${row('Phone', e.phone, true)}
             ${row('Service', e.work)}
