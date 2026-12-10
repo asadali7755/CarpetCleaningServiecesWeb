@@ -13,7 +13,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 1 | Page-2 keywords: retune the remaining pages (rug, office, odour) and check internal links | Me | ✅ 10 Dec 2026 |
 | 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ⛔ Blocked 10 Dec: hPanel outage (Hostinger status "hPanel Accessibility Issues"); retry later |
 | 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ✅ 10 Dec 2026 (owner turned it on) |
-| 4 | GBP primary category = "Carpet cleaning service" (check secondaries: rug cleaning, upholstery NOT on this profile) | You | ⏳ In progress |
+| 4 | GBP for the carpet site: no profile links to carpetcleaningdubai.com. "Madinat Alhaya" (055 127 5545, same number as this site) is primary "House cleaning service" and links to servedubai.ae; carpet is only an additional category. Owner decides: keep as is / point it here / new carpet-only profile | You decide, then You | ⏳ Waiting for owner decision |
 | 5 | GBP: re-upload the blank Sharjah product photo | You | ⏳ |
 | 6 | GBP reviews: ask every finished job for a review that names the area (Sharjah, Ajman, Al Nahda...). I write the WhatsApp message template | Both | ⏳ |
 | 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ |
@@ -41,3 +41,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   "pet odour cleaning UAE". Sharjah, Ajman, Dubai and Mussafah pages already
   carry their queries and the hub pages already link to Marina and Mussafah
   with the right anchors, so no change there.
+- 10 Dec 2026 — #4 checked in GBP Manager (read only). 5 profiles: AL HAYA
+  (Upholstery cleaning, sofashampooingdubai.com), Madinat Alhaya (House
+  cleaning primary + Car wash, Carpet cleaning, Upholstery; servedubai.ae;
+  055 127 5545), Servedubai (Corporate office, villadeepcleaning.com), Marble
+  polishing, trift-trades. None points to carpetcleaningdubai.com.
