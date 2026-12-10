@@ -64,6 +64,14 @@ same spam we already have.
 | 17 | No GA4 | Send GA4 ID, I set `GA_ID` | You + me |
 | 18 | seo-agents bot may write sofa content | Tell it: carpets and rugs only | You |
 
+#### P4 check results (10 Dec 2026)
+- **DMARC (12):** `v=DMARC1; p=none`. Hostinger mail on this domain already passes: SPF `include:_spf.mail.hostinger.com`, DKIM `hostingermail-a`. Leads are sent from mail.marblepro.ae, not this domain. Safe to tighten. In Hostinger → DNS, edit the `_dmarc` TXT record to:
+  `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r`
+- **SSL (13):** Let's Encrypt renewed 11 Nov 2026, valid to 9 Feb 2027. Auto-renew works. Nothing to do.
+- **Domain (14):** registrar is **GoDaddy** (DNS is at Hostinger). Expires **16 Oct 2027**. Turn on auto-renew in the GoDaddy account.
+- **Speed (15):** Hostinger CDN (`hcdn`) is already on; the server answers in ~0.11 s. Lighthouse (mobile, local): home 62, Dubai Marina 74; LCP 3.0-3.8 s. The slow part is JavaScript work in the browser (~3-6 s main-thread), not the Lithuania server. No Cloudflare needed. Later: cut JS on the home page (animations, client components). Note: HTML shows `x-hcdn-cache-status: DYNAMIC` (pages are not cached at the edge).
+- **Disavow refresh (16):** not done; Chrome extension disconnected. Low priority (Google ignores this spam). The current file already holds 1,582 domains.
+
 ### P5. Paid (later, owner's decision)
 Google Ads test, Sharjah + Ajman, ~AED 50/day. Competitors spend little, so a
 small budget is competitive.
