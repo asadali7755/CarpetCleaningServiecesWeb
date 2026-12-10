@@ -124,6 +124,7 @@ export const SERVICES: ServiceDetail[] = [
     ],
     faqs: [
       { q: "Can you remove pet urine smell from carpet?", a: "Yes. Pet urine odor is caused by uric acid crystals that remain in the carpet fibre and backing even after the visible stain is cleaned. Our enzyme-based treatment breaks down these crystals at a molecular level, eliminating the odor permanently rather than masking it with fragrance." },
+      { q: "Do you offer pet odour cleaning across the UAE?", a: "Yes. We treat dog and cat urine smells in carpets and rugs at homes in Dubai, Sharjah, Ajman, Abu Dhabi and the other Emirates. An enzyme treatment breaks down the urine crystals in the fibre and backing, so the smell goes instead of being covered with perfume." },
       { q: "Why does my carpet smell worse after I clean it myself?", a: "This commonly happens when too much water is used without proper extraction. The moisture reactivates bacteria and organic matter trapped in the carpet backing, producing a strong musty smell. It can also occur when cleaning solutions are not fully rinsed out. Our extraction machines take out the moisture that causes this problem." },
       { q: "How long does carpet odor removal take?", a: "It depends on the size of the area and how strong the smell is; severe pet or mildew odours can need more than one treatment. Send photos on WhatsApp and we tell you what to expect along with your free quote. Drying time depends on the carpet and on the AC and airflow in the room." },
       { q: "Is the odor removal treatment safe for my family?", a: "Yes. We use eco-friendly products that are safe for children and pets. Let the carpet dry fully before they use the room again." },
@@ -131,8 +132,8 @@ export const SERVICES: ServiceDetail[] = [
     ],
   },
   {
-    num: "04", slug: "rug-cleaning", name: "Rug Cleaning", h2: "Rug Cleaning Dubai — Wool, Shaggy, Silk & Synthetic Rugs",
-    metaDesc: "Rug cleaning in Dubai, Sharjah and Ajman for wool, shaggy, silk and synthetic rugs, with a method chosen for each fibre. Free quote on WhatsApp.",
+    num: "04", slug: "rug-cleaning", name: "Rug Cleaning", h2: "Rug Cleaning Dubai — Silk, Oriental, Wool & Shaggy Rugs",
+    metaDesc: "Rug cleaning in Dubai, Sharjah and Ajman: silk, oriental, wool, shaggy and synthetic rugs, each with its own method. Free quote on WhatsApp.",
     icon: "rug", kw: "rug cleaning Dubai · wool rug cleaning · shaggy rug cleaning UAE · rug cleaning Sharjah",
     img: "/images/services/specialized-rug-care-service-dubai.webp",
     cardImg: "/images/services/specialized-rug-care-service-dubai.webp",
@@ -160,6 +161,7 @@ export const SERVICES: ServiceDetail[] = [
     },
     faqs: [
       { q: "How much does rug cleaning cost in Dubai?", a: "It depends on the rug's size, its material (wool, silk, Persian or synthetic) and how soiled or stained it is. Send a photo and the rough size on WhatsApp and we reply with a free quote for that rug." },
+      { q: "Do you clean silk and oriental rugs in Dubai?", a: "Yes. Silk rugs are cleaned by hand with cold water, very little moisture and no rubbing, after a dye test on a hidden corner. Oriental and other handmade rugs get a low-moisture, pH-neutral wash that keeps natural dyes from running. We do this at your home in Dubai, Sharjah and Ajman." },
       { q: "How do you clean a shaggy rug without damaging the pile?", a: "We use specialized tools designed for deep pile that reach the base of the rug without tangling the long fibres. The process involves careful agitation from the base up, loosening trapped sand and dirt, followed by extraction. The result is usually dramatic because shaggy rugs hide a surprising amount of debris." },
       { q: "Do you clean rugs at my home?", a: "Yes. Our team cleans rugs at your home or office, so you do not need to take them anywhere. We check the fibre and colours first and choose the method to suit the rug." },
       { q: "How long does rug cleaning take?", a: "It depends on the size, fibre and condition of the rug. Send photos on WhatsApp and we tell you how long the visit will take along with your free quote. Thick wool rugs take longer to dry than thin synthetic ones." },
@@ -201,8 +203,8 @@ export const SERVICES: ServiceDetail[] = [
     ],
   },
   {
-    num: "06", slug: "commercial-carpet-cleaning", name: "Commercial Cleaning", h2: "Commercial & Office Carpet Cleaning UAE",
-    metaDesc: "Office and commercial carpet cleaning across the UAE: offices, shops, clinics and hotels, cleaned at times that suit your business. Free quote.",
+    num: "06", slug: "commercial-carpet-cleaning", name: "Commercial Cleaning", h2: "Office Carpet Cleaning Dubai — Commercial Carpets UAE",
+    metaDesc: "Office carpet cleaning in Dubai and across the UAE: offices, shops, clinics and hotels, cleaned at times that suit your business. Free quote.",
     icon: "office", kw: "office carpet cleaning service UAE · commercial carpet cleaning · residential and commercial carpet cleaning",
     img: "/images/gallery/commercial-carpet-cleaning-technician-uae.webp",
     cardImg: "/images/carpet/commercial-office-carpet-cleaning-uae.webp",
