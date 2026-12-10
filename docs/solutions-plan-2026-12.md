@@ -70,7 +70,7 @@ same spam we already have.
 - **SSL (13):** Let's Encrypt renewed 11 Nov 2026, valid to 9 Feb 2027. Auto-renew works. Nothing to do.
 - **Domain (14):** registrar is **GoDaddy** (DNS is at Hostinger). Expires **16 Oct 2027**. Turn on auto-renew in the GoDaddy account.
 - **Speed (15):** Hostinger CDN (`hcdn`) is already on; the server answers in ~0.11 s. Lighthouse (mobile, local): home 62, Dubai Marina 74; LCP 3.0-3.8 s. The slow part is JavaScript work in the browser (~3-6 s main-thread), not the Lithuania server. No Cloudflare needed. Later: cut JS on the home page (animations, client components). Note: HTML shows `x-hcdn-cache-status: DYNAMIC` (pages are not cached at the edge).
-- **Disavow refresh (16):** done 10 Dec. Moz showed 657 linking domains; 515 were new (mostly ".xyz" SEO-checker sites) and were added. `docs/disavow-carpetcleaningdubai-2026-12.txt` now holds 2,097 domains. You upload it once in Search Console; it replaces the old file.
+- **Disavow refresh (16):** done 10 Dec. Moz showed 657 linking domains; 515 were new (mostly ".xyz" SEO-checker sites) and were added. `docs/disavow-carpetcleaningdubai-2026-12.txt` now holds 2,097 domains. Uploaded to Search Console on 10 Dec 2026 (GSC shows "2097 domains and 0 URLs are disavowed").
 
 ### P5. Paid (later, owner's decision)
 Google Ads test, Sharjah + Ajman, ~AED 50/day. Competitors spend little, so a
