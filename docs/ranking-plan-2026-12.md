@@ -10,7 +10,7 @@ Resend inbox, site audit.
   improvements here give the fastest traffic.
 - Indexing is fine: 52 of 54 URLs indexed. The problem is ranking, not crawling.
 - Link profile: Authority Score 6, about 99% spam referring domains
-  (1,582 domains in `docs/disavow-carpetcleaningdubai-2026-11.txt`; not yet uploaded).
+  (1,582 domains in `docs/disavow-carpetcleaningdubai-2026-12.txt`; not yet uploaded).
 
 ## Why competitors are above us
 

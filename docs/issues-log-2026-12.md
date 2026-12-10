@@ -20,7 +20,7 @@ Solutions and priority order: `solutions-plan-2026-12.md`.
 |---|---|---|---|---|
 | 1 | Semrush/GSC | 5 clicks in 28 days; 236 queries at position 11-20 | Retitle/retune the matching pages, internal links | Me |
 | 2 | Semrush | Home page not tightly targeted at "carpet cleaning (services) in Dubai" | Rewrite home title, H1, intro | Me |
-| 3 | Semrush | Link profile ~99% spam (1,582 domains) | Upload `disavow-carpetcleaningdubai-2026-11.txt` to Search Console, check Manual actions | You |
+| 3 | Semrush | Link profile ~99% spam (1,582 domains) | Upload `disavow-carpetcleaningdubai-2026-12.txt` to Search Console, check Manual actions | You |
 | 4 | Majestic | Only 1 fresh referring domain, Trust Flow 1 (carpetprowash: TF 19, 215 domains) | 15-20 real UAE listings (dubaisbest, dxblocal, mistdirectory, khalasna, mydubaibest, Bing Places) | You |
 | 5 | Majestic | carpetsolutions.ae wins with TF 1 and 4 links, so its edge is GBP, reviews and focused home page, not links | Reviews naming areas, GBP carpet category | You |
 | 6 | Site | WhatsApp/call clicks were untracked | Done: `/api/click` emails each click (4 Dec) | Done |

@@ -2,7 +2,7 @@
 
 Source: Semrush Backlink Analytics (via Toolszen), referring-domains report,
 all 1,584 domains read and saved. Disavow file:
-[disavow-carpetcleaningdubai-2026-11.txt](disavow-carpetcleaningdubai-2026-11.txt).
+[disavow-carpetcleaningdubai-2026-12.txt](disavow-carpetcleaningdubai-2026-12.txt).
 
 ## What Semrush shows
 
