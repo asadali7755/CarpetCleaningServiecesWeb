@@ -11,9 +11,9 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | # | Task | Owner | Status |
 |---|---|---|---|
 | 1 | Page-2 keywords: retune the remaining pages (rug, office, odour) and check internal links | Me | ✅ 10 Dec 2026 |
-| 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ⏳ Next |
-| 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ⏳ |
-| 4 | GBP primary category = "Carpet cleaning service" (check secondaries: rug cleaning, upholstery NOT on this profile) | You | ⏳ |
+| 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ⛔ Blocked 10 Dec: hPanel outage (Hostinger status "hPanel Accessibility Issues"); retry later |
+| 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ✅ 10 Dec 2026 (owner turned it on) |
+| 4 | GBP primary category = "Carpet cleaning service" (check secondaries: rug cleaning, upholstery NOT on this profile) | You | ⏳ In progress |
 | 5 | GBP: re-upload the blank Sharjah product photo | You | ⏳ |
 | 6 | GBP reviews: ask every finished job for a review that names the area (Sharjah, Ajman, Al Nahda...). I write the WhatsApp message template | Both | ⏳ |
 | 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ |
