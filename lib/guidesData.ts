@@ -11,7 +11,7 @@ export interface Guide {
 export const GUIDES: Guide[] = [
   {
     slug: "how-to-choose-carpet-cleaning-company-dubai",
-    title: "How to Choose a Carpet Cleaning Company in Dubai: 9 Questions to Ask",
+    title: "Choosing a Carpet Cleaning Company in Dubai: 9 Questions",
     h1: "How to Choose a Carpet Cleaning Company in Dubai and the UAE",
     description: "Nine questions to ask before you book a carpet cleaner in Dubai, Sharjah or Ajman: where the work is done, how rugs are tested, what you get in the quote.",
     kw: ["how to choose carpet cleaning company Dubai", "best carpet cleaner Dubai", "carpet cleaning questions to ask", "carpet cleaning company UAE"],

@@ -35,7 +35,7 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Carpet Cleaning Dubai | Carpet Washing & Rug Cleaning at Home",
+    default: "Carpet Cleaning Services in Dubai | Carpet Washing at Home",
     // No brand suffix: it pushed 38 of 39 titles over 60 characters, and the
     // brand name is still being decided. Keep each page title <= 60 chars.
     template: "%s",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     locale: "en_AE",
     url: SITE_URL,
     siteName: BRAND,
-    title: "Carpet Cleaning Dubai | Carpet Washing & Rug Cleaning at Home",
+    title: "Carpet Cleaning Services in Dubai | Carpet Washing at Home",
     description:
       "Carpet deep shampoo cleaning at your home or office, with stain and odour removal across all UAE Emirates. Free quote on WhatsApp.",
     images: [
@@ -82,7 +82,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Carpet Cleaning Dubai | Carpet Washing & Rug Cleaning at Home",
+    title: "Carpet Cleaning Services in Dubai | Carpet Washing at Home",
     description:
       "Carpet deep shampoo cleaning at your home or office. Stain and odour removal across all UAE Emirates.",
     images: [`${SITE_URL}/opengraph-image`],

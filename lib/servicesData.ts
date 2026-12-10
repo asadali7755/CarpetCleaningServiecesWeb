@@ -101,7 +101,7 @@ export const SERVICES: ServiceDetail[] = [
     ],
   },
   {
-    num: "03", slug: "odor-removal", name: "Odor Removal", h2: "Deep Carpet Odor Removing Services Dubai",
+    num: "03", slug: "odor-removal", name: "Odor Removal", h2: "Odour Removal Services Dubai — Carpets & Rugs",
     metaDesc: "Carpet odour removal in Dubai: musty, damp, pet and food smells treated at the source, at your home or office. Eco-friendly products. Free quote.",
     icon: "wind", kw: "carpet odor removing · carpet smell removal Dubai · musty carpet cleaning UAE",
     img: "/images/services/carpet-odor-removal-service-dubai.webp",

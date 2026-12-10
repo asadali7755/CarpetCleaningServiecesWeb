@@ -130,7 +130,7 @@ export const LOCATIONS: Location[] = [
   {
     slug: "abu-dhabi", name: "Abu Dhabi", ar: "أبوظبي", image: "/emirates/abu-dhabi.webp",
     metaDesc: "Carpet cleaning company in Abu Dhabi: carpet washing, deep shampoo and rug cleaning at your home or office — Khalifa City, Reem, Mussafah. Free quote.",
-    h1: "Carpet Cleaning Company Abu Dhabi — Homes, Villas & Offices",
+    h1: "Carpet Cleaning Abu Dhabi — Homes, Villas & Offices",
     seeAlso: [
       { before: "Villa in Khalifa City? See", label: "carpet cleaning in Khalifa City", href: "/locations/abu-dhabi/khalifa-city" },
       { before: "In Mussafah or Musaffah Shabiya? See", label: "carpet cleaning in Mussafah", href: "/locations/abu-dhabi/mussafah" },

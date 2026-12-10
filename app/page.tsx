@@ -85,9 +85,9 @@ export default function Home() {
         <div className="rh-wrap rh-hero-grid">
           <div className="rh-hero-copy">
             <p className="rh-kicker"><span className="rh-dot" /> Dubai · Sharjah · Ajman · all 7 emirates</p>
-            <h1 className="rh-h1">Carpet Cleaning in <em>Dubai</em> &amp; the UAE</h1>
+            <h1 className="rh-h1">Carpet Cleaning Services in <em>Dubai</em> &amp; the UAE</h1>
             <p className="rh-lead">
-              Professional carpet cleaning company in Dubai with home and office service across all 7 UAE Emirates.
+              Professional carpet cleaning services in Dubai, with home and office visits across all 7 UAE Emirates.
               Deep shampoo extraction, stubborn stain removal, and odor treatment — at your home or office, with eco-friendly products and a free quote on WhatsApp.
             </p>
             <div className="rh-cta">
