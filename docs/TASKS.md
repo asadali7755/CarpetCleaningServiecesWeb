@@ -13,8 +13,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 1 | Page-2 keywords: retune the remaining pages (rug, office, odour) and check internal links | Me | ✅ 10 Dec 2026 |
 | 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ⛔ Blocked 10 Dec: hPanel outage (Hostinger status "hPanel Accessibility Issues"); retry later |
 | 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ✅ 10 Dec 2026 (owner turned it on) |
-| 4 | GBP for the carpet site: no profile links to carpetcleaningdubai.com. "Madinat Alhaya" (055 127 5545, same number as this site) is primary "House cleaning service" and links to servedubai.ae; carpet is only an additional category. Owner decides: keep as is / point it here / new carpet-only profile | You decide, then You | ⏳ Waiting for owner decision |
-| 5 | GBP: re-upload the blank Sharjah product photo | You | ⏳ |
+| 4 | GBP: one shared profile "Madinat Alhaya" for servedubai.ae + this site (owner decision). Primary House cleaning, additional Carpet cleaning (Google has no "rug cleaning" category). Site schema already points to this GBP (cid 6869714684941781181) | Both | ✅ 11 Dec 2026 (no change needed) |
+| 5 | GBP: re-upload the blank Sharjah product photo | You | ⏳ Next |
 | 6 | GBP reviews: ask every finished job for a review that names the area (Sharjah, Ajman, Al Nahda...). I write the WhatsApp message template | Both | ⏳ |
 | 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ |
 | 8 | GA4: send the Measurement ID (G-XXXX), I set `GA_ID` in components/constants.ts and push | Both | ⏳ |
@@ -25,6 +25,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
+| 16 | GBP Products: add carpet services (carpet shampoo, rug, Persian, stain, odour, office) with a "Learn more" link to each carpetcleaningdubai.com page, so the shared profile sends carpet clicks here | Both | ⏳ |
 
 ## Done before this tracker
 - Tool audit (Semrush, Majestic, Moz, SpyFu, Woorank) and research plan.
@@ -46,3 +47,9 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   cleaning primary + Car wash, Carpet cleaning, Upholstery; servedubai.ae;
   055 127 5545), Servedubai (Corporate office, villadeepcleaning.com), Marble
   polishing, trift-trades. None points to carpetcleaningdubai.com.
+- 11 Dec 2026 — #4: owner keeps one GBP (Madinat Alhaya) for both sites.
+  Categories left as they are; tried adding a rug category, Google has none.
+  Website stays servedubai.ae; this site's schema (sameAs/hasMap) and contact
+  map already point to the same profile. Short name "sofa-carpet-cleaning-
+  services" was rejected by Google (not urgent). Added #16 (GBP products
+  linking to carpet pages).
