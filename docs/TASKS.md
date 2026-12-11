@@ -14,8 +14,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ⛔ Blocked 10 Dec: hPanel outage (Hostinger status "hPanel Accessibility Issues"); retry later |
 | 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ✅ 10 Dec 2026 (owner turned it on) |
 | 4 | GBP: one shared profile "Madinat Alhaya" for servedubai.ae + this site (owner decision). Primary House cleaning, additional Carpet cleaning (Google has no "rug cleaning" category). Site schema already points to this GBP (cid 6869714684941781181) | Both | ✅ 11 Dec 2026 (no change needed) |
-| 5 | GBP: re-upload the blank Sharjah product photo | You | ⏳ Next |
-| 6 | GBP reviews: ask every finished job for a review that names the area (Sharjah, Ajman, Al Nahda...). I write the WhatsApp message template | Both | ⏳ |
+| 5 | GBP: Sharjah product photo | You | ✅ 11 Dec 2026 (photo already there; product links to /locations/sharjah) |
+| 6 | GBP reviews: ask every finished job for a review that names the area (Sharjah, Ajman, Al Nahda...). I write the WhatsApp message template | Both | ⏳ Next |
 | 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ |
 | 8 | GA4: send the Measurement ID (G-XXXX), I set `GA_ID` in components/constants.ts and push | Both | ⏳ |
 | 9 | seo-agents bot: carpets and rugs only, no sofa wording | You | ⏳ |
@@ -25,7 +25,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
-| 16 | GBP Products: add carpet services (carpet shampoo, rug, Persian, stain, odour, office) with a "Learn more" link to each carpetcleaningdubai.com page, so the shared profile sends carpet clicks here | Both | ⏳ |
+| 16 | GBP Products: 9 exist (Carpet Cleaning Sharjah, Carpet Cleaning Ajman, Rug Cleaning, Persian Carpet Cleaning, Carpet shampoo + car seats, marble, mattress, sofa). Check each carpet product's landing URL points to its carpetcleaningdubai.com page; add stain, odour and office products | Both | ⏳ |
 
 ## Done before this tracker
 - Tool audit (Semrush, Majestic, Moz, SpyFu, Woorank) and research plan.
@@ -53,3 +53,6 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   map already point to the same profile. Short name "sofa-carpet-cleaning-
   services" was rejected by Google (not urgent). Added #16 (GBP products
   linking to carpet pages).
+- 11 Dec 2026 — #5: opened Products in the GBP owner panel. "Carpet Cleaning
+  Sharjah" has a photo and links to carpetcleaningdubai.com/locations/sharjah.
+  Nothing changed or published.
