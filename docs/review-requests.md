@@ -55,7 +55,7 @@ once. Never more than one reminder.
 
 ## Reminder (once, after 3 days, any language)
 > Hi {Name}, just a gentle reminder in case you missed it. Your Google review
-> would mean a lot to us: https://g.page/r/Cb1IPdAbIVZfEBM/review. Thank you!
+> would mean a lot to us: https://g.page/r/Cb1IPdAbIVZfEBM/review  Thank you!
 
 ## Reply templates for the owner
 - **5 stars:** "Thank you {Name}! We're glad your {carpet / rug / Persian rug}
