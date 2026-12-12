@@ -16,10 +16,10 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 4 | GBP: one shared profile "Madinat Alhaya" for servedubai.ae + this site (owner decision). Primary House cleaning, additional Carpet cleaning (Google has no "rug cleaning" category). Site schema already points to this GBP (cid 6869714684941781181) | Both | ✅ 11 Dec 2026 (no change needed) |
 | 5 | GBP: Sharjah product photo | You | ✅ 11 Dec 2026 (photo already there; product links to /locations/sharjah) |
 | 6 | GBP reviews: templates (EN / Roman Urdu / Arabic), review link, reply templates and rules in `docs/review-requests.md`. Owner/team now sends one after every job | Both | ✅ 12 Dec 2026 (templates ready; sending is ongoing) |
-| 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ Next |
-| 8 | GA4: send the Measurement ID (G-XXXX), I set `GA_ID` in components/constants.ts and push | Both | ⏳ |
-| 9 | seo-agents bot: carpets and rugs only, no sofa wording | You | ⏳ |
-| 10 | Listings week 1: Bing Places, Apple Business Connect, HiDubai, Yellow Pages UAE, Foursquare | You | ⏳ |
+| 7 | GBP weekly posts with real job photos | You | ✅ 12 Dec 2026 (owner already posting; keep it weekly) |
+| 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
+| 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
+| 10 | Listings week 1: Bing Places, Apple Business Connect, HiDubai, Yellow Pages UAE, Foursquare | You | ⏳ Next |
 | 11 | Listings week 2: EmiratesBD, Kompass UAE, Hotfrog, YalaFind, dubaisbest.com, dxblocal.ae | You | ⏳ |
 | 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
@@ -60,3 +60,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   https://g.page/r/Cb1IPdAbIVZfEBM/review decodes to the Madinat Alhaya CID,
   so it is the shared profile. Sending to every customer is now a habit for
   the owner/team (no gating, no incentives).
+- 12 Dec 2026 — #7: owner already posts on GBP. #8: GA4 already live
+  (commit 7a2f242, ID in live HTML). #9: seo-agents carpet config is now
+  carpets/rugs only; any sofa/upholstery/mattress/curtain word blocks a topic
+  or a draft.
