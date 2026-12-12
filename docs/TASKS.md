@@ -15,8 +15,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ✅ 10 Dec 2026 (owner turned it on) |
 | 4 | GBP: one shared profile "Madinat Alhaya" for servedubai.ae + this site (owner decision). Primary House cleaning, additional Carpet cleaning (Google has no "rug cleaning" category). Site schema already points to this GBP (cid 6869714684941781181) | Both | ✅ 11 Dec 2026 (no change needed) |
 | 5 | GBP: Sharjah product photo | You | ✅ 11 Dec 2026 (photo already there; product links to /locations/sharjah) |
-| 6 | GBP reviews: ask every finished job for a review that names the area (Sharjah, Ajman, Al Nahda...). I write the WhatsApp message template | Both | ⏳ Next |
-| 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ |
+| 6 | GBP reviews: templates (EN / Roman Urdu / Arabic), review link, reply templates and rules in `docs/review-requests.md`. Owner/team now sends one after every job | Both | ✅ 12 Dec 2026 (templates ready; sending is ongoing) |
+| 7 | GBP weekly posts with real job photos (gbp-posts session has drafts) | You | ⏳ Next |
 | 8 | GA4: send the Measurement ID (G-XXXX), I set `GA_ID` in components/constants.ts and push | Both | ⏳ |
 | 9 | seo-agents bot: carpets and rugs only, no sofa wording | You | ⏳ |
 | 10 | Listings week 1: Bing Places, Apple Business Connect, HiDubai, Yellow Pages UAE, Foursquare | You | ⏳ |
@@ -56,3 +56,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 - 11 Dec 2026 — #5: opened Products in the GBP owner panel. "Carpet Cleaning
   Sharjah" has a photo and links to carpetcleaningdubai.com/locations/sharjah.
   Nothing changed or published.
+- 12 Dec 2026 — #6: wrote docs/review-requests.md. Review link
+  https://g.page/r/Cb1IPdAbIVZfEBM/review decodes to the Madinat Alhaya CID,
+  so it is the shared profile. Sending to every customer is now a habit for
+  the owner/team (no gating, no incentives).
