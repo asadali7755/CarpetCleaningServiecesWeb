@@ -21,7 +21,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
 | 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies), ~~Hotfrog~~ (added 13 Dec, free, waiting verification), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (blog), ~~dxblocal.ae~~ (no add form) | You | ✅ 13 Dec 2026 |
-| 12 | Listings week 3: ~~mistdirectory.ae~~ (saved 13 Dec, mobile + email verified), ~~khalasna.com~~ (profile live 13 Dec, services/prices pending), mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | 🔄 In progress |
+| 12 | Listings week 3: ~~mistdirectory.ae~~ (saved, mobile + email verified), ~~khalasna.com~~ (profile live, prices pending), ~~mydubaibest.com~~ (free listing in review, carpet ranking), ~~ServiceMarket~~ (paid lead plans via sales team, owner's call), ~~Justlife / Urban Company~~ (own staff, no company listing), ~~HandyUAE~~ (not found) | You | ✅ 13 Dec 2026 |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
@@ -122,3 +122,14 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   quotes win, so reply fast. Services & prices NOT added: the form needs a
   "price from", and prices are not confirmed (see audit 3a). Add once the boss
   gives starting prices.
+- 13 Dec 2026 — #12 mydubaibest.com: free Basic listing (account leoali851@gmail.com),
+  added through the "no public address" route with the GBP Maps link
+  (cid 6869714684941781181), ranking "The 20 Best Carpet Cleaning Services in
+  Dubai". Status "Under review"; editing (photo, hours, services, description)
+  unlocks after they verify by email. Did NOT take Pro (AED 249/yr) or Top.
+- 13 Dec 2026 — #12 done. ServiceMarket: partner sign-up goes through a sales
+  form and paid lead plans, so it is the owner's call (not done). Justlife and
+  Urban Company use their own staff/individual pros, no company listing.
+  HandyUAE: no such directory found. Free ones seen for later: uaeinquiry.com,
+  uaethrive.com (free DIY route). Re-check around 20 Dec: mydubaibest verified ->
+  add photo, hours, services, description; Khalasna prices when boss gives them.
