@@ -33,7 +33,7 @@ const GUIDE_SECTIONS = [
       },
       {
         q: "How do I contact Al Haya Carpet Cleaning Services?",
-        a: `You can reach Al Haya Carpet Cleaning Services by phone or WhatsApp at ${PHONE_DISPLAY} (international: ${PHONE_TEL}), by email at ${EMAIL}, or through our website contact form at ${SITE_URL}/contact. We are available daily from 8:00 AM to 10:00 PM. Same-day slots are often available.`,
+        a: `You can reach Al Haya Carpet Cleaning Services by phone or WhatsApp at ${PHONE_DISPLAY} (international: ${PHONE_TEL}), by email at ${EMAIL}, or through our website contact form at ${SITE_URL}/contact. We are available Monday to Saturday from 9:00 AM to 10:00 PM. Same-day slots are often available.`,
       },
       {
         q: "Who comes to my home to clean the carpets?",
@@ -125,7 +125,7 @@ const GUIDE_SECTIONS = [
       },
       {
         q: "How do I book a carpet cleaning appointment with Al Haya?",
-        a: `Booking carpet cleaning with Al Haya is simple: (1) Call or WhatsApp us at ${PHONE_DISPLAY} — available daily 8 AM to 10 PM, (2) Send an email to ${EMAIL}, or (3) Fill out the contact form at ${SITE_URL}/contact. Send a photo of the carpet and we reply with a free quote and the first free time. Same-day slots are often available.`,
+        a: `Booking carpet cleaning with Al Haya is simple: (1) Call or WhatsApp us at ${PHONE_DISPLAY} — available Monday to Saturday, 9 AM to 10 PM, (2) Send an email to ${EMAIL}, or (3) Fill out the contact form at ${SITE_URL}/contact. Send a photo of the carpet and we reply with a free quote and the first free time. Same-day slots are often available.`,
       },
     ],
   },

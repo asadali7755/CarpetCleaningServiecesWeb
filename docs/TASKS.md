@@ -70,3 +70,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   GBP description (no same-day / eco-friendly / guarantee claims); saved on
   GBP, pending Google review. TODO: press Sync on Bing once more after Google
   approves it. Next in #10: Apple Business Connect.
+- 13 Dec 2026 — Hours made the same everywhere: Mon–Sat 9 AM – 10 PM (as on
+  GBP and servedubai.ae). Carpet site text, schema (no Sunday, opens 09:00) and
+  the seo-agents bot fact updated. Apple Business Connect: no Apple ID here, so
+  the boss will list it; form details in docs/apple-business-connect.md.

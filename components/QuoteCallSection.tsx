@@ -10,7 +10,7 @@ const BENEFITS = [
   { icon: 'clipboard', title: 'Free consultation', desc: 'Talk it through with a cleaning expert, no pressure.' },
   { icon: 'shield', title: 'Trained, checked team', desc: 'Every cleaner is trained and background-checked.' },
   { icon: 'clock', title: 'We call you back', desc: 'Leave your number and our team calls you to arrange the visit.' },
-  { icon: 'calendar', title: '7 days a week', desc: 'Available 8 AM to 10 PM, every day of the week.' },
+  { icon: 'calendar', title: 'Monday to Saturday', desc: 'Available 9 AM to 10 PM, Monday to Saturday.' },
 ];
 
 export default function QuoteCallSection() {

@@ -112,7 +112,7 @@ export default async function LocationPage({ params }: { params: Promise<{ slug:
             <div className="lp-stats" data-stagger>
               <div className="lp-stat"><b>{l.cityCount}+</b><span>Areas covered</span></div>
               <div className="lp-stat"><b>Same day</b><span>Slots often free</span></div>
-              <div className="lp-stat"><b>7 days</b><span>8 AM – 10 PM</span></div>
+              <div className="lp-stat"><b>Mon – Sat</b><span>9 AM – 10 PM</span></div>
               <div className="lp-stat"><b>Free</b><span>Quote on WhatsApp</span></div>
             </div>
           }
