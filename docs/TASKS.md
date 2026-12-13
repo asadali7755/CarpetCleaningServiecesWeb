@@ -20,8 +20,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
-| 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies, no free add), Hotfrog (bot check, owner opens it), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (editorial blog, no listing form), ~~dxblocal.ae~~ (pulls from Google, no add form) | You | ⏳ In progress |
-| 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
+| 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies), ~~Hotfrog~~ (added 13 Dec, free, waiting verification), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (blog), ~~dxblocal.ae~~ (no add form) | You | ✅ 13 Dec 2026 |
+| 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ Next |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
@@ -104,3 +104,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 - 13 Dec 2026 — #11 Kompass dropped: sign-up only lets you pick a company already
   in their database ("No company found? Contact us"); adding a new one goes
   through their sales team. B2B directory, little value for home cleaning.
+- 13 Dec 2026 — #11 done. Hotfrog: free listing added (account leoali851@gmail.com),
+  Office 718 Tamani Art Tower, Cleaning Services, servedubai.ae. Did NOT press
+  "Claim Now" (leads to paid packages); Hotfrog publishes after its own check.
+  Re-check around 20 Dec: Hotfrog + YalaFind live, Yellow Pages website fix,
+  Foursquare website/hours edit, Bing re-sync. Next: #12 listings week 3.
