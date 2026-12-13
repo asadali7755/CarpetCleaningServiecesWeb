@@ -20,7 +20,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
-| 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), Kompass UAE (not listed, needs account), Hotfrog (bot check, owner opens it), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (editorial blog, no listing form), ~~dxblocal.ae~~ (pulls from Google, no add form) | You | ⏳ In progress |
+| 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies, no free add), Hotfrog (bot check, owner opens it), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (editorial blog, no listing form), ~~dxblocal.ae~~ (pulls from Google, no add form) | You | ⏳ In progress |
 | 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
@@ -101,3 +101,6 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   YalaFind review. No logo uploaded yet (add AL-HAYA logo later). Apple sheet
   now has the Business Bay address (docs/Apple-Business-Connect-Details.docx).
   Left in #11: Kompass UAE (free account) and Hotfrog (bot check, owner opens).
+- 13 Dec 2026 — #11 Kompass dropped: sign-up only lets you pick a company already
+  in their database ("No company found? Contact us"); adding a new one goes
+  through their sales team. B2B directory, little value for home cleaning.
