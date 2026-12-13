@@ -19,7 +19,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 7 | GBP weekly posts with real job photos | You | ✅ 12 Dec 2026 (owner already posting; keep it weekly) |
 | 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
-| 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect, HiDubai, Yellow Pages UAE, Foursquare | You | ⏳ In progress (Bing done 13 Dec) |
+| 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), Yellow Pages UAE (listing exists, website fix sent by owner), Foursquare | You | ⏳ In progress |
 | 11 | Listings week 2: EmiratesBD, Kompass UAE, Hotfrog, YalaFind, dubaisbest.com, dxblocal.ae | You | ⏳ |
 | 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
@@ -74,3 +74,9 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   GBP and servedubai.ae). Carpet site text, schema (no Sunday, opens 09:00) and
   the seo-agents bot fact updated. Apple Business Connect: no Apple ID here, so
   the boss will list it; form details in docs/apple-business-connect.md.
+- 13 Dec 2026 — #10: HiDubai is closed (redirects to investindubai.gov.ae),
+  dropped. Yellow Pages UAE already lists Madinat Alhaya
+  (yellowpages-uae.com/madinat-alhaya-building-cleaning-services-200704):
+  phone 055 127 5545 correct, website wrong (servedubai.com → servedubai.ae).
+  The fix goes through their "Update Listing" form (needs owner's name, email
+  and a reCAPTCHA), so the owner submits it. Next: Foursquare.
