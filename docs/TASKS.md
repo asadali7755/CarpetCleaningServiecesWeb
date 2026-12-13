@@ -21,7 +21,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
 | 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies), ~~Hotfrog~~ (added 13 Dec, free, waiting verification), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (blog), ~~dxblocal.ae~~ (no add form) | You | ✅ 13 Dec 2026 |
-| 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ Next |
+| 12 | Listings week 3: ~~mistdirectory.ae~~ (saved 13 Dec, mobile + email verified), ~~khalasna.com~~ (profile live 13 Dec, services/prices pending), mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | 🔄 In progress |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
@@ -109,3 +109,16 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   "Claim Now" (leads to paid packages); Hotfrog publishes after its own check.
   Re-check around 20 Dec: Hotfrog + YalaFind live, Yellow Pages website fix,
   Foursquare website/hours edit, Bing re-sync. Next: #12 listings week 3.
+- 13 Dec 2026 — #12 Mist Directory saved: Cleaning and Pest Control Services
+  (Cleaning, House cleaning, Upholstery), Office 718 Tamani Art Tower, Business Bay,
+  servedubai.ae, logo + 4 real photos (docs/listing-media/). Mobile +971 55 127 5545
+  OTP-verified (the field only takes +971, so the Pakistan number could not be
+  used), email verified. Trade licence still "Verification Pending" (optional).
+- 13 Dec 2026 — #12 Khalasna profile created (account leoali851@gmail.com):
+  khalasna.com/pro/madinat-alhaya-building-cleaning-services. Main service
+  "Sofa, carpet & mattress cleaning", Dubai + 12 areas, all emirates except Al Ain,
+  about text, website, address, logo, 4 photos, hours Mon-Sat 9 AM-10 PM.
+  Free, 0% commission; customer job requests come by email/WhatsApp, first 5
+  quotes win, so reply fast. Services & prices NOT added: the form needs a
+  "price from", and prices are not confirmed (see audit 3a). Add once the boss
+  gives starting prices.
