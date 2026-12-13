@@ -19,8 +19,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 7 | GBP weekly posts with real job photos | You | ✅ 12 Dec 2026 (owner already posting; keep it weekly) |
 | 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
-| 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), Foursquare | You | ⏳ In progress |
-| 11 | Listings week 2: EmiratesBD, Kompass UAE, Hotfrog, YalaFind, dubaisbest.com, dxblocal.ae | You | ⏳ |
+| 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
+| 11 | Listings week 2: EmiratesBD, Kompass UAE, Hotfrog, YalaFind, dubaisbest.com, dxblocal.ae | You | ⏳ Next |
 | 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
@@ -83,3 +83,11 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 - 13 Dec 2026 — Owner sent the Yellow Pages UAE update request (website →
   servedubai.ae, hours Mon-Sat 9-10). Their form allows max 150 characters and
   no special characters. Re-check the listing around 20 Dec.
+- 13 Dec 2026 — #10 Foursquare: created
+  app.foursquare.com/v/madinat-alhaya-building-cleaning-services/6b1e5266bc21414be5513b38
+  (Professional Cleaning Service, inside Tamani Arts Building, Office 718,
+  phone +971 55 127 5545). The add form has no website field and the edit page
+  errored right after creation; add website https://servedubai.ae/ and hours
+  Mon-Sat 9-10 via "Edit this place" in a few days. Re-check list for #10:
+  Bing re-sync after GBP description approval, Yellow Pages around 20 Dec,
+  Apple when the boss confirms.
