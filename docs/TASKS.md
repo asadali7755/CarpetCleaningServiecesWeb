@@ -20,7 +20,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
-| 11 | Listings week 2: EmiratesBD, Kompass UAE, Hotfrog, YalaFind, dubaisbest.com, dxblocal.ae | You | ⏳ Next |
+| 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), Kompass UAE (not listed, needs account), Hotfrog (bot check, owner opens it), YalaFind (not listed, needs account), ~~dubaisbest.com~~ (editorial blog, no listing form), ~~dxblocal.ae~~ (pulls from Google, no add form) | You | ⏳ In progress |
 | 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
@@ -91,3 +91,8 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   Mon-Sat 9-10 via "Edit this place" in a few days. Re-check list for #10:
   Bing re-sync after GBP description approval, Yellow Pages around 20 Dec,
   Apple when the boss confirms.
+- 13 Dec 2026 — #11 checked: EmiratesBD dead, dubaisbest.com is a blog and
+  dxblocal.ae has no add form, so those three are dropped. Kompass UAE and
+  YalaFind do not list us; both need the owner to create a free account.
+  Hotfrog shows a bot check. Details sheet for all directories:
+  docs/listing-details.md.
