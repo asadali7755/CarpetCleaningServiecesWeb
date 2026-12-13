@@ -19,7 +19,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 7 | GBP weekly posts with real job photos | You | ✅ 12 Dec 2026 (owner already posting; keep it weekly) |
 | 8 | GA4 G-3KKFHBNHCM in components/constants.ts, live on the site | Both | ✅ 12 Dec 2026 |
 | 9 | seo-agents bot: carpets/rugs only (sites/carpetcleaningdubai.json: sofa/upholstery/mattress/curtain blocked, sofa page swapped for Persian rug page) | Me | ✅ 12 Dec 2026 |
-| 10 | Listings week 1: Bing Places, Apple Business Connect, HiDubai, Yellow Pages UAE, Foursquare | You | ⏳ Next |
+| 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect, HiDubai, Yellow Pages UAE, Foursquare | You | ⏳ In progress (Bing done 13 Dec) |
 | 11 | Listings week 2: EmiratesBD, Kompass UAE, Hotfrog, YalaFind, dubaisbest.com, dxblocal.ae | You | ⏳ |
 | 12 | Listings week 3: mistdirectory.ae, khalasna.com, mydubaibest.com, ServiceMarket, Urban Company/Justlife, HandyUAE | You | ⏳ |
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
@@ -64,3 +64,9 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   (commit 7a2f242, ID in live HTML). #9: seo-agents carpet config is now
   carpets/rugs only; any sofa/upholstery/mattress/curtain word blocks a topic
   or a draft.
+- 13 Dec 2026 — #10 Bing Places: Madinat Alhaya listing already existed
+  (verified, "Pending publish", ETA 7-12 days). Re-synced with Google; the old
+  description with the wrong number 055-1275535 is gone. Owner approved a new
+  GBP description (no same-day / eco-friendly / guarantee claims); saved on
+  GBP, pending Google review. TODO: press Sync on Bing once more after Google
+  approves it. Next in #10: Apple Business Connect.
