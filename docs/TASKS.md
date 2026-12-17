@@ -11,7 +11,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | # | Task | Owner | Status |
 |---|---|---|---|
 | 1 | Page-2 keywords: retune the remaining pages (rug, office, odour) and check internal links | Me | ✅ 10 Dec 2026 |
-| 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ⛔ Blocked 10 Dec: hPanel outage (Hostinger status "hPanel Accessibility Issues"); retry later |
+| 2 | DMARC: Hostinger → DNS → edit `_dmarc` TXT to `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` | You | ✅ 17 Dec 2026 (record changed from `p=none`; Hostinger nameserver confirms) |
 | 3 | Domain auto-renew ON at GoDaddy (expires 16 Oct 2027) | You | ✅ 10 Dec 2026 (owner turned it on) |
 | 4 | GBP: one shared profile "Madinat Alhaya" for servedubai.ae + this site (owner decision). Primary House cleaning, additional Carpet cleaning (Google has no "rug cleaning" category). Site schema already points to this GBP (cid 6869714684941781181) | Both | ✅ 11 Dec 2026 (no change needed) |
 | 5 | GBP: Sharjah product photo | You | ✅ 11 Dec 2026 (photo already there; product links to /locations/sharjah) |
@@ -151,3 +151,9 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   real job photos from docs/listing-media. Car seats, marble, mattress -> servedubai
   and sofa -> sofashampooingdubai left as they are. Note for the boss: the Marble
   polishing product text names another company ("AL DHIKI").
+- 17 Dec 2026 — #2 done. Hostinger -> External domains -> carpetcleaningdubai.com
+  -> DNS: `_dmarc` TXT changed from `v=DMARC1; p=none` to
+  `v=DMARC1; p=quarantine; pct=100; adkim=r; aspf=r` (TTL 3600). Checked first:
+  mail on this domain goes through Hostinger (SPF include + DKIM hostingermail-a/b/c);
+  website leads are sent from mail.marblepro.ae, so they are not affected. Other
+  DNS records untouched. solar.dns-parking.com returns the new value.
