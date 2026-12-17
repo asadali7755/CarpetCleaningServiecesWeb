@@ -22,7 +22,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
 | 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies), ~~Hotfrog~~ (added 13 Dec, free, waiting verification), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (blog), ~~dxblocal.ae~~ (no add form) | You | ✅ 13 Dec 2026 |
 | 12 | Listings week 3: ~~mistdirectory.ae~~ (saved, mobile + email verified), ~~khalasna.com~~ (profile live, prices pending), ~~mydubaibest.com~~ (free listing in review, carpet ranking), ~~ServiceMarket~~ (paid lead plans via sales team, owner's call), ~~Justlife / Urban Company~~ (own staff, no company listing), ~~HandyUAE~~ (not found) | You | ✅ 13 Dec 2026 |
-| 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ⏳ |
+| 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ✅ 17 Dec 2026 (local mobile 72–75 → 86; re-check live after deploy) |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
 | 16 | GBP Products: 9 exist (Carpet Cleaning Sharjah, Carpet Cleaning Ajman, Rug Cleaning, Persian Carpet Cleaning, Carpet shampoo + car seats, marble, mattress, sofa). Check each carpet product's landing URL points to its carpetcleaningdubai.com page; add stain, odour and office products | Both | ⏳ |
@@ -133,3 +133,11 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   HandyUAE: no such directory found. Free ones seen for later: uaeinquiry.com,
   uaethrive.com (free DIY route). Re-check around 20 Dec: mydubaibest verified ->
   add photo, hours, services, description; Khalasna prices when boss gives them.
+- 17 Dec 2026 — #13 done. Live mobile Lighthouse was 69 (TBT 570 ms, main thread
+  5.9 s). Our own JS is only ~70 KB; the rest is the Next.js/React runtime, so the
+  wins were elsewhere: (1) GA4 library now loads after the page has loaded
+  (next/script lazyOnload; events wait in dataLayer, nothing is lost); (2) the
+  carpet backdrop keeps its pattern on phones but stops animating (desktop still
+  animates). Local prod build, mobile median: 72–75 → 86, TBT ~550–680 → ~180 ms.
+  LCP stays ~3.7 s in the lab (React hydration tasks); without throttling it is ~0.7 s.
+  Re-run Lighthouse on the live site after Hostinger deploys.

@@ -148,7 +148,9 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <WhatsAppLeadGate />
         {GA_ID && (
           <>
-            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="afterInteractive" />
+            {/* The library loads after the page has loaded so it doesn't slow the first view;
+                gtag() calls made before that wait in dataLayer and are sent once it arrives. */}
+            <Script src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`} strategy="lazyOnload" />
             <Script id="ga4" strategy="afterInteractive">{`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${GA_ID}');`}</Script>
           </>
         )}

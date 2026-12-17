@@ -495,6 +495,9 @@ button, input, select, textarea, .cc-gbp-btn,
 @media (max-width: 720px) {
   .carpet-border { width: 22px; background-size: 22px 33px; opacity: 0.45; }
   .carpet-field { opacity: 0.16; }
+  /* phones: keep the pattern, drop the motion (it costs main-thread time on slow CPUs) */
+  .carpet-bg .carpet-field, .carpet-bg .carpet-medallion, .carpet-bg .carpet-border { animation: none !important; will-change: auto; }
+  .carpet-bg .carpet-medallion { transform: translate(-50%, -50%); opacity: 0.2; }
 }
 @media (prefers-reduced-motion: reduce) {
   .carpet-field, .carpet-medallion { animation: none !important; }
