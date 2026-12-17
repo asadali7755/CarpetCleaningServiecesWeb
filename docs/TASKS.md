@@ -25,7 +25,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ✅ 17 Dec 2026 (live mobile 69 → 78 median, runs 75–89; local 72–75 → 86) |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
-| 16 | GBP Products: 9 exist (Carpet Cleaning Sharjah, Carpet Cleaning Ajman, Rug Cleaning, Persian Carpet Cleaning, Carpet shampoo + car seats, marble, mattress, sofa). Check each carpet product's landing URL points to its carpetcleaningdubai.com page; add stain, odour and office products | Both | ⏳ |
+| 16 | GBP Products: carpet product links checked (Sharjah, Ajman, Rug, Persian, Carpet shampoo all point to their carpetcleaningdubai.com pages); "sofa" taken out of the Sharjah/Ajman descriptions; added Carpet Stain Removal, Carpet Odour Removal, Office Carpet Cleaning | Both | ✅ 17 Dec 2026 |
 
 ## Done before this tracker
 - Tool audit (Semrush, Majestic, Moz, SpyFu, Woorank) and research plan.
@@ -143,3 +143,11 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   Live after deploy (17 Dec, 3 runs from here): 89 / 75 / 78, median 78, TBT
   570 → ~330 ms. Live runs swing a lot with the network; check again in
   PageSpeed Insights later.
+- 17 Dec 2026 — #16 done. GBP (Madinat Alhaya) now has 12 products. Carpet ones
+  link to: /locations/sharjah, /locations/ajman, /services/rug-cleaning,
+  /services/persian-rug-cleaning-dubai, /services/carpet-cleaning, and the new
+  /services/stain-removal, /services/odor-removal,
+  /services/commercial-carpet-cleaning (all 200). New products have no price and
+  real job photos from docs/listing-media. Car seats, marble, mattress -> servedubai
+  and sofa -> sofashampooingdubai left as they are. Note for the boss: the Marble
+  polishing product text names another company ("AL DHIKI").
