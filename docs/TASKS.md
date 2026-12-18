@@ -22,7 +22,7 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
 | 10 | Listings week 1: ~~Bing Places~~ (verified, pending publish), Apple Business Connect (boss lists it, docs/apple-business-connect.md), ~~HiDubai~~ (site closed), ~~Yellow Pages UAE~~ (update request sent 13 Dec), ~~Foursquare~~ (created 13 Dec) | You | ✅ 13 Dec 2026 (only Apple left, with the boss) |
 | 11 | Listings week 2: ~~EmiratesBD~~ (domain for sale), ~~Kompass UAE~~ (only existing companies), ~~Hotfrog~~ (added 13 Dec, free, waiting verification), ~~YalaFind~~ (submitted 13 Dec, in review), ~~dubaisbest.com~~ (blog), ~~dxblocal.ae~~ (no add form) | You | ✅ 13 Dec 2026 |
 | 12 | Listings week 3: ~~mistdirectory.ae~~ (saved, mobile + email verified), ~~khalasna.com~~ (profile live, prices pending), ~~mydubaibest.com~~ (free listing in review, carpet ranking), ~~ServiceMarket~~ (paid lead plans via sales team, owner's call), ~~Justlife / Urban Company~~ (own staff, no company listing), ~~HandyUAE~~ (not found) | You | ✅ 13 Dec 2026 |
-| 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ✅ 17 Dec 2026 (live mobile 69 → 78 median, runs 75–89; local 72–75 → 86) |
+| 13 | Home page speed: cut JavaScript (mobile Lighthouse 62 → 80+) | Me | ✅ 17 Dec 2026 (live mobile 69 → 78 median, runs 75–89; local 72–75 → 86). Re-check 18 Dec: 83 median |
 | 14 | Re-check rankings in Search Console (around 7 Jan 2027) and pick the next pages to improve | Me | ⏳ |
 | 15 | Google Ads test plan (Sharjah + Ajman, ~AED 50/day) | Both | ⏸️ Later (owner's call) |
 | 16 | GBP Products: carpet product links checked (Sharjah, Ajman, Rug, Persian, Carpet shampoo all point to their carpetcleaningdubai.com pages); "sofa" taken out of the Sharjah/Ajman descriptions; added Carpet Stain Removal, Carpet Odour Removal, Office Carpet Cleaning | Both | ✅ 17 Dec 2026 |
@@ -157,3 +157,9 @@ DNS, accounts). **Both** = you give access or an ID, I do the rest.
   mail on this domain goes through Hostinger (SPF include + DKIM hostingermail-a/b/c);
   website leads are sent from mail.marblepro.ae, so they are not affected. Other
   DNS records untouched. solar.dns-parking.com returns the new value.
+- 18 Dec 2026 — #13 re-check. Live mobile Lighthouse, 3 runs: 80 / 83 / 84,
+  median 83 (target 80+ met). TBT ~290 ms (was ~330), lab LCP ~3.6 s (the hero
+  text), layout shift 0.
+- 18 Dec 2026 — GBP Marble polishing product: "AL DHIKI" removed from its text
+  ("best service from us"); saved, waiting for Google review. "Carpet Odour
+  Removal" and "Office Carpet Cleaning" are now approved.
